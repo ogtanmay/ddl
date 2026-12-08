@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --paper-bg: #F5EFE2;
+    --paper-surface: #EAE0CC;
+    --ink-primary: #2B1E16;
+    --ink-muted: #6A584A;
+    --terracotta: #C85A32;
+    --marigold: #D99B26;
+    --peepal: #4E7A58;
+    --indigo-wash: #344B6E;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: var(--paper-bg);
+    color: var(--ink-primary);
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+.font-display {
+  font-family: "Fraunces", Georgia, serif;
+}
+
+.font-mono-tabular {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.watercolor-paper {
+  background-color: #F5EFE2;
+  background-image:
+    radial-gradient(circle at 18% 20%, rgba(217, 155, 38, 0.08), transparent 45%),
+    radial-gradient(circle at 82% 78%, rgba(200, 90, 50, 0.07), transparent 48%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(74, 53, 37, 0.015) 0px,
+      rgba(74, 53, 37, 0.015) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+}
+
+.watercolor-card {
+  background-color: rgba(245, 239, 226, 0.96);
+  border: 1px solid rgba(74, 53, 37, 0.18);
+  box-shadow: 0 12px 32px -8px rgba(43, 30, 22, 0.18);
+}
+
+.watercolor-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.watercolor-scroll::-webkit-scrollbar-track {
+  background: rgba(74, 53, 37, 0.06);
+  border-radius: 4px;
+}
+
+.watercolor-scroll::-webkit-scrollbar-thumb {
+  background: rgba(74, 53, 37, 0.25);
+  border-radius: 4px;
+}

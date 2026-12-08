@@ -1,0 +1,466 @@
+[
+  {
+    "id": "dlg_meera_ch1",
+    "npcId": "meera",
+    "priority": 20,
+    "conditions": { "chapterMax": 1, "excludedFlags": ["talked_meera_intro"] },
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "meera",
+        "speakerName": "Meera",
+        "text": "Good morning, Aarav beta. I left fresh cardamom chai warming by the chulha. Your father already went down to the fields worrying about Devendra's rent notice.",
+        "choices": [
+          { "label": "I'll help at the farm and earn some rupees today, Ma.", "nextNodeId": "n2_help", "friendshipDelta": 8, "setFlags": { "talked_meera_intro": true }, "giveItemId": "ing_tea_leaves", "giveQty": 2 },
+          { "label": "Did you see my watercolor sketchbook on the verandah?", "nextNodeId": "n2_art", "friendshipDelta": 6, "setFlags": { "talked_meera_intro": true }, "giveItemId": "pigment_ochre", "giveQty": 1 }
+        ]
+      },
+      "n2_help": {
+        "id": "n2_help",
+        "speakerId": "meera",
+        "speakerName": "Meera",
+        "text": "Bless your kind heart. Take these Assam tea leaves and speak with Kabir under the banyan tree, then walk south to check on Gopal at the Farmlands.",
+        "nextNodeId": null
+      },
+      "n2_art": {
+        "id": "n2_art",
+        "speakerId": "meera",
+        "speakerName": "Meera",
+        "text": "I tucked it safely beside your turmeric paint cake! Paint what makes your heart steady—just remember to visit Kabir by the banyan and Gopal at the Farmlands too.",
+        "nextNodeId": null
+      }
+    }
+  },
+  {
+    "id": "dlg_meera_general",
+    "npcId": "meera",
+    "priority": 5,
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "meera",
+        "speakerName": "Meera",
+        "text": "The clay chulha is always warm when you come home, Aarav. Have you been eating properly while running up and down those hills?",
+        "choices": [
+          { "label": "Let's cook something together on the chulha.", "nextNodeId": null, "openModal": "cooking", "startQuestId": "q_meera_spices" },
+          { "label": "How is Baba holding up with the crops?", "nextNodeId": "n_baba", "friendshipDelta": 4 },
+          { "label": "I'm fine, Ma. Just checking in!", "nextNodeId": null }
+        ]
+      },
+      "n_baba": {
+        "id": "n_baba",
+        "speakerId": "meera",
+        "speakerName": "Meera",
+        "text": "He acts stern about painting because he remembers how hard 1991 was when the monsoon failed. When he sees people value your work, his shoulders will soften.",
+        "nextNodeId": null
+      }
+    }
+  },
+  {
+    "id": "dlg_kabir_ch1",
+    "npcId": "kabir",
+    "priority": 20,
+    "conditions": { "chapterMax": 2, "excludedFlags": ["kabir_palace_hint"] },
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "kabir",
+        "speakerName": "Kabir",
+        "text": "Aarav! Finally! Munna swore he saw lantern smoke drifting out of the old Royal Palace on the hill last night. Reckon old Hariram finally unlocked the courtyard?",
+        "choices": [
+          { "label": "We should climb up to the palace once I help at the farm!", "nextNodeId": "n2", "friendshipDelta": 8, "setFlags": { "kabir_palace_hint": true } },
+          { "label": "Have you tried Shyamlal's pakoras today?", "nextNodeId": "n2_snack", "friendshipDelta": 5, "setFlags": { "kabir_palace_hint": true } }
+        ]
+      },
+      "n2": {
+        "id": "n2",
+        "speakerId": "kabir",
+        "speakerName": "Kabir",
+        "text": "Deal! Meet me around the bazaar or riverbank later. Oh—and take these spare potato tubers from my uncle's sack if you're planting today.",
+        "onEnter": { "giveItemId": "seed_potato", "giveQty": 2 },
+        "nextNodeId": null
+      },
+      "n2_snack": {
+        "id": "n2_snack",
+        "speakerId": "kabir",
+        "speakerName": "Kabir",
+        "text": "Always thinking with your stomach! Come on—head south to the Farmlands first, then let's explore the hillside.",
+        "nextNodeId": null
+      }
+    }
+  },
+  {
+    "id": "dlg_kabir_general",
+    "npcId": "kabir",
+    "priority": 5,
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "kabir",
+        "speakerName": "Kabir",
+        "text": "1996 might feel quiet in Devgarh, Aarav, but between your paintings and that forgotten palace up on the ridge, something big is waking up.",
+        "choices": [
+          { "label": "What do the villagers say about the palace?", "nextNodeId": "n_lore", "friendshipDelta": 3 },
+          { "label": "Catch you later, Kabir!", "nextNodeId": null }
+        ]
+      },
+      "n_lore": {
+        "id": "n_lore",
+        "speakerId": "kabir",
+        "speakerName": "Kabir",
+        "text": "Devendra tells everyone the palace is cursed rubble so nobody pokes around. Dadi Amma says that's nonsense—it was built by painters and stone masons.",
+        "nextNodeId": null
+      }
+    }
+  },
+  {
+    "id": "dlg_saira_general",
+    "npcId": "saira",
+    "priority": 10,
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "saira",
+        "speakerName": "Saira",
+        "text": "Look at how afternoon light turns the sandstone ochre, Aarav. Tube watercolors from the city are expensive, so I grind wild indigo and river clay instead.",
+        "choices": [
+          { "label": "Teach me how to prepare earth pigments!", "nextNodeId": "n_pigment", "friendshipDelta": 8, "startQuestId": "q_saira_pigments" },
+          { "label": "Let's open my Painting Studio and review our studies.", "nextNodeId": null, "openModal": "painting" },
+          { "label": "See you by the riverbank, Saira.", "nextNodeId": null }
+        ]
+      },
+      "n_pigment": {
+        "id": "n_pigment",
+        "speakerId": "saira",
+        "speakerName": "Saira",
+        "text": "Gather terracotta clay by the Riverbank and wild indigo leaves in Forest Hills. Once you mix them in your studio, every wash feels alive with Devgarh itself.",
+        "nextNodeId": null
+      }
+    }
+  },
+  {
+    "id": "dlg_hariram_gate",
+    "npcId": "hariram",
+    "priority": 30,
+    "conditions": { "excludedFlags": ["palace_gate_open"] },
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "hariram",
+        "speakerName": "Hariram",
+        "text": "Ah... Raghav's boy, with charcoal still on your fingers. Few in Devgarh climb this hill anymore. Tell me honestly—why do you wish to step beyond the palace gate?",
+        "choices": [
+          { "label": "I want to paint its arches and learn Devgarh's true history.", "nextNodeId": "n2_open", "friendshipDelta": 12, "setFlags": { "palace_gate_open": true }, "giveItemId": "relic_palace_key", "giveQty": 1 },
+          { "label": "Just looking around out of curiosity.", "nextNodeId": "n2_wait", "friendshipDelta": 2 }
+        ]
+      },
+      "n2_open": {
+        "id": "n2_open",
+        "speakerId": "hariram",
+        "speakerName": "Hariram",
+        "text": "Spoken like a true member of the old guild. Take the Brass Lotus Key—the Royal Courtyard is open to you. Read the 1462 Arch Inscription inside; the stones remember what villagers forgot.",
+        "nextNodeId": null
+      },
+      "n2_wait": {
+        "id": "n2_wait",
+        "speakerId": "hariram",
+        "speakerName": "Hariram",
+        "text": "Curiosity fades quickly, boy. Return when you carry an artist's patience—or seek the stray key near the Old Temple shrine.",
+        "nextNodeId": null
+      }
+    }
+  },
+  {
+    "id": "dlg_hariram_open",
+    "npcId": "hariram",
+    "priority": 10,
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "hariram",
+        "speakerName": "Hariram",
+        "text": "Each chamber in the palace mirrors a season of the valley. Listen to the inscriptions carefully, Aarav—every fountain, bell, and astrolabe obeys an older harmony.",
+        "choices": [
+          { "label": "Who was Raja Suryadev really?", "nextNodeId": "n_raja", "friendshipDelta": 5 },
+          { "label": "Thank you for trusting me with the key, Hariram ji.", "nextNodeId": null }
+        ]
+      },
+      "n_raja": {
+        "id": "n_raja",
+        "speakerId": "hariram",
+        "speakerName": "Hariram",
+        "text": "A reluctant king who loved grinding mineral blues more than ruling armies. Find the Secret Archives beneath the library, and his own handwriting will answer you.",
+        "nextNodeId": null
+      }
+    }
+  },
+  {
+    "id": "dlg_shyamlal_ch4",
+    "npcId": "shyamlal",
+    "priority": 25,
+    "conditions": { "chapterMin": 4, "excludedFlags": ["tea_shop_rescued"] },
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "shyamlal",
+        "speakerName": "Shyamlal",
+        "text": "Oh, Aarav! Thank goodness you came! I twisted my wrist lifting the brass milk kettle this morning, and Devendra says if I miss rent this week he'll board up the stall!",
+        "choices": [
+          { "label": "Rest your wrist, Uncle—I'll run the Tea Stall right now!", "nextNodeId": null, "friendshipDelta": 12, "openModal": "tea_shop", "giveItemId": "ing_tea_leaves", "giveQty": 4 },
+          { "label": "Let me grab supplies first, I'll be right back.", "nextNodeId": null }
+        ]
+      }
+    }
+  },
+  {
+    "id": "dlg_shyamlal_general",
+    "npcId": "shyamlal",
+    "priority": 8,
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "shyamlal",
+        "speakerName": "Shyamlal",
+        "text": "Nothing mends a tired afternoon like ginger-cardamom chai in an earthy clay kulhad! Want to help behind the counter or grab tea supplies?",
+        "choices": [
+          { "label": "Help serve customers at the Tea Stall.", "nextNodeId": null, "openModal": "tea_shop" },
+          { "label": "How is business in 1996?", "nextNodeId": "n_biz", "friendshipDelta": 4 },
+          { "label": "Keep the kettle boiling, Shyamlal ji!", "nextNodeId": null }
+        ]
+      },
+      "n_biz": {
+        "id": "n_biz",
+        "speakerId": "shyamlal",
+        "speakerName": "Shyamlal",
+        "text": "Steady when the rains fall—everyone craves hot pakoras! Even Devendra secretly sends his servant for samosas when nobody is watching.",
+        "nextNodeId": null
+      }
+    }
+  },
+  {
+    "id": "dlg_dadi_amma",
+    "npcId": "dadi_amma",
+    "priority": 10,
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "dadi_amma",
+        "speakerName": "Dadi Amma",
+        "text": "Sit beside me for a moment, Aarav. My eyes grow misty, yet I remember my grandmother telling of Devgarh's 15th-century painters who made pigments out of flowers and river stone.",
+        "choices": [
+          { "label": "Have you heard of the 1468 Chronicle Scrolls?", "nextNodeId": "n_scrolls", "startQuestId": "q_dadi_scrolls", "friendshipDelta": 6 },
+          { "label": "What happened to the true land charter of Devgarh?", "nextNodeId": "n_charter", "friendshipDelta": 5 },
+          { "label": "Rest well, Dadi Amma.", "nextNodeId": null }
+        ]
+      },
+      "n_scrolls": {
+        "id": "n_scrolls",
+        "speakerId": "dadi_amma",
+        "speakerName": "Dadi Amma",
+        "text": "Several palm-leaf chronicles were left inside the palace's courtyard and library. If you find two of them, bring word—they list the names of our ancestors!",
+        "nextNodeId": null
+      },
+      "n_charter": {
+        "id": "n_charter",
+        "speakerId": "dadi_amma",
+        "speakerName": "Dadi Amma",
+        "text": "Devendra waves colonial-era deeds, claiming the hillside belongs to his family. Yet Raja Suryadev's 1471 Charter sealed inside the Secret Archives declares both the hill and farmlands belong to the village.",
+        "nextNodeId": null
+      }
+    }
+  },
+  {
+    "id": "dlg_raghav",
+    "npcId": "raghav",
+    "priority": 10,
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "raghav",
+        "speakerName": "Raghav",
+        "text": "Life in a small village leaves little room for daydreams, Aarav. Seeds, monsoon rain, and honest work put roti on our plate.",
+        "choices": [
+          { "label": "My paintings and farm work can both support our family, Baba.", "nextNodeId": "n_proud", "friendshipDelta": 8 },
+          { "label": "I'll keep helping on the Farmlands.", "nextNodeId": null, "friendshipDelta": 5 }
+        ]
+      },
+      "n_proud": {
+        "id": "n_proud",
+        "speakerId": "raghav",
+        "speakerName": "Raghav",
+        "text": "Hmph... you sound more grown up every week. Show me your finished watercolors when you are ready. If your work helps Devgarh, I will not stand in your way.",
+        "nextNodeId": null
+      }
+    }
+  },
+  {
+    "id": "dlg_gopal",
+    "npcId": "gopal",
+    "priority": 10,
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "gopal",
+        "speakerName": "Gopal",
+        "text": "Ah, Aarav! The soil is soft and ready. Till a plot, sow seasonal seeds, and keep them watered—unless the monsoon rain saves us the effort!",
+        "choices": [
+          { "label": "Teach me which crops suit this season.", "nextNodeId": "n_crops", "startQuestId": "q_gopal_monsoon", "friendshipDelta": 6 },
+          { "label": "Do you have any spare coriander seeds?", "nextNodeId": "n_gift", "requiredFlag": "talked_gopal_once" },
+          { "label": "Back to the furrows!", "nextNodeId": null, "setFlags": { "talked_gopal_once": true } }
+        ]
+      },
+      "n_crops": {
+        "id": "n_crops",
+        "speakerId": "gopal",
+        "speakerName": "Gopal",
+        "text": "Coriander, potatoes, and chillies grow in every season. Wheat and tomatoes love sunny winter and summer days, while paddy rice drinks the Monsoon rains. Harvest two crops and show me!",
+        "onEnter": { "setFlags": { "talked_gopal_once": true }, "giveItemId": "seed_coriander", "giveQty": 2 },
+        "nextNodeId": null
+      },
+      "n_gift": {
+        "id": "n_gift",
+        "speakerId": "gopal",
+        "speakerName": "Gopal",
+        "text": "Lata at the Village Market keeps fresh seed packets stocked every day—and sells your harvests for top Rupee rates!",
+        "nextNodeId": null
+      }
+    }
+  },
+  {
+    "id": "dlg_devendra",
+    "npcId": "devendra",
+    "priority": 10,
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "devendra",
+        "speakerName": "Devendra",
+        "text": "Painting clouds on paper won't pay back your father's field dues, boy. Once I fence the hilltop road, nobody will waste afternoons wandering into crumbling ruins.",
+        "choices": [
+          { "label": "The hill and fields belong to Devgarh's people, not just your ledger.", "nextNodeId": "n_defy", "friendshipDelta": -2 },
+          { "label": "We'll pay every rupee fairly, Devendra ji.", "nextNodeId": null }
+        ]
+      },
+      "n_defy": {
+        "id": "n_defy",
+        "speakerId": "devendra",
+        "speakerName": "Devendra",
+        "text": "Bold words for sixteen! Unless you dig up a 500-year-old royal decree proving otherwise, mind your brushes and leave land matters to elders.",
+        "nextNodeId": null
+      }
+    }
+  },
+  {
+    "id": "dlg_lata",
+    "npcId": "lata",
+    "priority": 10,
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "lata",
+        "speakerName": "Lata",
+        "text": "Welcome to Devgarh Bazaar, Aarav! Fresh heirloom seeds, pantry spices, milk, and fair prices for every crop and cooked snack you bring.",
+        "choices": [
+          { "label": "Browse Seeds, Groceries & Sell Harvests", "nextNodeId": null, "openModal": "shop" },
+          { "label": "How are market prices today?", "nextNodeId": "n_prices", "friendshipDelta": 4 }
+        ]
+      },
+      "n_prices": {
+        "id": "n_prices",
+        "speakerId": "lata",
+        "speakerName": "Lata",
+        "text": "Homemade dishes like Aloo Paratha and Dal Chawal fetch strong rupees, and fresh tomatoes or chillies always sell out before dusk!",
+        "nextNodeId": null
+      }
+    }
+  },
+  {
+    "id": "dlg_savitri",
+    "npcId": "savitri",
+    "priority": 10,
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "savitri",
+        "speakerName": "Savitri",
+        "text": "Between marigold garlands, clay lamps, and hot festival jalebis, preparing the Devgarh Fair takes the whole village pulling together!",
+        "choices": [
+          { "label": "I want to help cook or paint for the fair!", "nextNodeId": "n_fair", "friendshipDelta": 6 },
+          { "label": "Everything smells wonderful already, Auntie.", "nextNodeId": null }
+        ]
+      },
+      "n_fair": {
+        "id": "n_fair",
+        "speakerId": "savitri",
+        "speakerName": "Savitri",
+        "text": "Cook a warm batch of Monsoon Pakora or Crisp Jalebi at home, and capture the festival lanterns on canvas in your studio. Devgarh will remember this evening for years!",
+        "nextNodeId": null
+      }
+    }
+  },
+  {
+    "id": "dlg_tara",
+    "npcId": "tara",
+    "priority": 10,
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "tara",
+        "speakerName": "Tara",
+        "text": "Aarav, you and Saira remind me why I became a teacher in Devgarh. Talent blooms anywhere if someone hands a child paper and encouragement.",
+        "choices": [
+          { "label": "Tell me about the Regional Art Exhibition!", "nextNodeId": "n_exhibit", "friendshipDelta": 6 },
+          { "label": "Open my Painting Portfolio.", "nextNodeId": null, "openModal": "painting" }
+        ]
+      },
+      "n_exhibit": {
+        "id": "n_exhibit",
+        "speakerId": "tara",
+        "speakerName": "Tara",
+        "text": "Once you complete three full watercolor works in your studio and earn your father's blessing in Chapter 6, Vikram and I will send your portfolio beyond the hills!",
+        "nextNodeId": null
+      }
+    }
+  },
+  {
+    "id": "dlg_kaveri",
+    "npcId": "kaveri",
+    "priority": 10,
+    "rootNodeId": "n1",
+    "nodes": {
+      "n1": {
+        "id": "n1",
+        "speakerId": "kaveri",
+        "speakerName": "Kaveri",
+        "text": "Red clay from the river ghat spins into kulhads for chai—and dries into the richest terracotta paint you'll ever brush onto cotton paper!",
+        "choices": [
+          { "label": "I can gather River Terracotta Clay for your kiln.", "nextNodeId": "n_clay", "startQuestId": "q_kaveri_clay", "friendshipDelta": 5 },
+          { "label": "Your pottery always brightens the bazaar.", "nextNodeId": null, "friendshipDelta": 3 }
+        ]
+      },
+      "n_clay": {
+        "id": "n_clay",
+        "speakerId": "kaveri",
+        "speakerName": "Kaveri",
+        "text": "Check along the muddy reeds at the Riverbank. Bring word once you've gathered some—I'll pay you fairly for the help!",
+        "nextNodeId": null
+      }
+    }
+  }
+]

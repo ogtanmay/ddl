@@ -1,0 +1,494 @@
+[
+  {
+    "id": "devgarh_village",
+    "name": "Devgarh Village",
+    "subtitle": "Dusty ochre lanes beneath the ancient banyan · 1996",
+    "isPalaceSubArea": false,
+    "width": 1440,
+    "height": 1020,
+    "groundTheme": "village_earth",
+    "ambientProfile": "village",
+    "defaultSpawnX": 720,
+    "defaultSpawnY": 520,
+    "portals": [
+      { "id": "p_home", "label": "Aarav's Home", "x": 250, "y": 310, "width": 70, "height": 54, "targetZone": "aarav_home", "spawnX": 450, "spawnY": 580 },
+      { "id": "p_farm", "label": "To Farmlands", "x": 160, "y": 930, "width": 160, "height": 60, "targetZone": "farmlands", "spawnX": 220, "spawnY": 130 },
+      { "id": "p_market", "label": "To Village Market", "x": 1370, "y": 480, "width": 60, "height": 160, "targetZone": "village_market", "spawnX": 130, "spawnY": 460 },
+      { "id": "p_river", "label": "To Riverbank", "x": 1160, "y": 940, "width": 160, "height": 60, "targetZone": "riverbank", "spawnX": 180, "spawnY": 140 },
+      { "id": "p_forest", "label": "To Forest Hills", "x": 190, "y": 40, "width": 150, "height": 60, "targetZone": "forest_hills", "spawnX": 240, "spawnY": 840 },
+      { "id": "p_palace", "label": "Hilltop Palace Road", "x": 700, "y": 40, "width": 170, "height": 60, "targetZone": "royal_palace", "spawnX": 640, "spawnY": 780 },
+      { "id": "p_temple", "label": "To Old Temple", "x": 1220, "y": 60, "width": 150, "height": 60, "targetZone": "old_temple", "spawnX": 180, "spawnY": 720 }
+    ],
+    "interactives": [
+      { "id": "v_bench_banyan", "kind": "bench", "label": "Rest beneath Banyan Tree", "x": 650, "y": 470 },
+      { "id": "v_well", "kind": "well", "label": "Village Stone Well", "x": 860, "y": 540 },
+      { "id": "v_board", "kind": "notice_board", "label": "Panchayat Notice Board", "x": 960, "y": 410 }
+    ],
+    "collectibles": [
+      { "id": "col_vil_marigold", "itemId": "gift_marigold_garland", "quantity": 1, "x": 510, "y": 360, "label": "Fallen Marigolds" },
+      { "id": "col_vil_coriander", "itemId": "crop_coriander", "quantity": 2, "x": 380, "y": 680, "label": "Courtyard Coriander" }
+    ],
+    "props": [
+      { "kind": "house_aarav", "x": 250, "y": 230, "w": 190, "h": 140, "label": "Aarav's Cottage", "solid": true },
+      { "kind": "house_village", "x": 520, "y": 220, "w": 170, "h": 130, "label": "Dadi Amma's Home", "solid": true },
+      { "kind": "house_village", "x": 1030, "y": 240, "w": 180, "h": 130, "label": "Devendra's Haveli", "solid": true },
+      { "kind": "house_village", "x": 450, "y": 730, "w": 170, "h": 130, "label": "Kabir's Home", "solid": true },
+      { "kind": "banyan_tree", "x": 670, "y": 390, "w": 160, "h": 140, "solid": true },
+      { "kind": "peepal_tree", "x": 1150, "y": 660, "w": 120, "h": 110, "solid": true },
+      { "kind": "well", "x": 860, "y": 540, "w": 70, "h": 70, "solid": true },
+      { "kind": "flowers", "x": 500, "y": 380 },
+      { "kind": "flowers", "x": 780, "y": 650 },
+      { "kind": "wooden_fence", "x": 150, "y": 350, "w": 90, "h": 24, "solid": true }
+    ]
+  },
+  {
+    "id": "aarav_home",
+    "name": "Aarav's Home",
+    "subtitle": "Sunlit verandah, clay chulha, and watercolor sketches",
+    "isPalaceSubArea": false,
+    "width": 900,
+    "height": 700,
+    "groundTheme": "home_interior",
+    "ambientProfile": "home",
+    "defaultSpawnX": 450,
+    "defaultSpawnY": 540,
+    "portals": [
+      { "id": "p_home_exit", "label": "Step Outside to Devgarh", "x": 450, "y": 650, "width": 130, "height": 50, "targetZone": "devgarh_village", "spawnX": 250, "spawnY": 380 }
+    ],
+    "interactives": [
+      { "id": "home_bed", "kind": "bed", "label": "Charpai Bed (Rest / Next Morning)", "x": 200, "y": 220 },
+      { "id": "home_kitchen", "kind": "kitchen", "label": "Meera's Clay Chulha (Cook)", "x": 690, "y": 230 },
+      { "id": "home_easel", "kind": "easel", "label": "Aarav's Watercolor Desk", "x": 440, "y": 210 }
+    ],
+    "collectibles": [
+      { "id": "col_home_ochre", "itemId": "pigment_ochre", "quantity": 1, "x": 520, "y": 260, "label": "Turmeric Paint Cake" }
+    ],
+    "props": [
+      { "kind": "flowers", "x": 160, "y": 520 },
+      { "kind": "flowers", "x": 740, "y": 520 },
+      { "kind": "wooden_fence", "x": 120, "y": 140, "w": 660, "h": 30, "solid": true }
+    ]
+  },
+  {
+    "id": "farmlands",
+    "name": "Farmlands",
+    "subtitle": "Rich alluvial plots fed by the canal and summer rain",
+    "isPalaceSubArea": false,
+    "width": 1280,
+    "height": 960,
+    "groundTheme": "farmland_soil",
+    "ambientProfile": "farm",
+    "defaultSpawnX": 220,
+    "defaultSpawnY": 160,
+    "portals": [
+      { "id": "p_farm_village", "label": "North to Devgarh Village", "x": 220, "y": 40, "width": 160, "height": 60, "targetZone": "devgarh_village", "spawnX": 220, "spawnY": 850 },
+      { "id": "p_farm_river", "label": "East to Riverbank", "x": 1210, "y": 480, "width": 60, "height": 160, "targetZone": "riverbank", "spawnX": 130, "spawnY": 480 }
+    ],
+    "interactives": [
+      { "id": "farm_well", "kind": "well", "label": "Draw Irrigation Water", "x": 310, "y": 330 },
+      { "id": "farm_bench", "kind": "bench", "label": "Rest by the Haystack", "x": 980, "y": 290 }
+    ],
+    "collectibles": [
+      { "id": "col_farm_potato", "itemId": "seed_potato", "quantity": 2, "x": 960, "y": 720, "label": "Spare Seed Tubers" },
+      { "id": "col_farm_chilli", "itemId": "crop_chilli", "quantity": 1, "x": 280, "y": 760, "label": "Wild Chilli Bush" }
+    ],
+    "props": [
+      { "kind": "house_village", "x": 1020, "y": 190, "w": 170, "h": 125, "label": "Gopal's Tool Shed", "solid": true },
+      { "kind": "well", "x": 310, "y": 330, "w": 75, "h": 75, "solid": true },
+      { "kind": "peepal_tree", "x": 190, "y": 640, "w": 120, "h": 110, "solid": true },
+      { "kind": "wooden_fence", "x": 450, "y": 280, "w": 420, "h": 22, "solid": true },
+      { "kind": "flowers", "x": 890, "y": 640 }
+    ]
+  },
+  {
+    "id": "village_market",
+    "name": "Village Market",
+    "subtitle": "Spiced steam from Shyamlal's stall and colourful bazaar awnings",
+    "isPalaceSubArea": false,
+    "width": 1320,
+    "height": 920,
+    "groundTheme": "market_cobble",
+    "ambientProfile": "market",
+    "defaultSpawnX": 160,
+    "defaultSpawnY": 460,
+    "portals": [
+      { "id": "p_mkt_village", "label": "West to Devgarh Village", "x": 40, "y": 460, "width": 60, "height": 160, "targetZone": "devgarh_village", "spawnX": 1280, "spawnY": 480 },
+      { "id": "p_mkt_river", "label": "South to Riverbank", "x": 960, "y": 850, "width": 160, "height": 60, "targetZone": "riverbank", "spawnX": 960, "spawnY": 140 }
+    ],
+    "interactives": [
+      { "id": "mkt_tea_stall", "kind": "tea_stall", "label": "Shyamlal's Tea Stall (Manage & Brew)", "x": 520, "y": 290 },
+      { "id": "mkt_bazaar", "kind": "market_stall", "label": "Devgarh Bazaar & Seed Merchant", "x": 860, "y": 300 },
+      { "id": "mkt_board", "kind": "notice_board", "label": "Village Fair & Art Notice Board", "x": 690, "y": 540 }
+    ],
+    "collectibles": [
+      { "id": "col_mkt_sugar", "itemId": "ing_sugar", "quantity": 2, "x": 380, "y": 720, "label": "Jaggery Sample" }
+    ],
+    "props": [
+      { "kind": "tea_stall_hut", "x": 520, "y": 210, "w": 210, "h": 130, "label": "Shyamlal's Chai Stall", "solid": true },
+      { "kind": "market_canopy", "x": 860, "y": 210, "w": 210, "h": 130, "label": "Seed & Spice Bazaar", "solid": true },
+      { "kind": "market_canopy", "x": 330, "y": 650, "w": 180, "h": 115, "label": "Potter's Corner", "solid": true },
+      { "kind": "banyan_tree", "x": 1120, "y": 560, "w": 140, "h": 130, "solid": true },
+      { "kind": "flowers", "x": 700, "y": 700 }
+    ]
+  },
+  {
+    "id": "riverbank",
+    "name": "Riverbank",
+    "subtitle": "Reed-lined ghats where red clay and dragonflies meet the current",
+    "isPalaceSubArea": false,
+    "width": 1320,
+    "height": 960,
+    "groundTheme": "river_meadow",
+    "ambientProfile": "river",
+    "defaultSpawnX": 190,
+    "defaultSpawnY": 160,
+    "hasWaterStrip": { "x": 0, "y": 640, "width": 1320, "height": 320 },
+    "portals": [
+      { "id": "p_riv_village", "label": "North-West to Devgarh Village", "x": 180, "y": 40, "width": 160, "height": 60, "targetZone": "devgarh_village", "spawnX": 1160, "spawnY": 850 },
+      { "id": "p_riv_farm", "label": "West to Farmlands", "x": 40, "y": 460, "width": 60, "height": 160, "targetZone": "farmlands", "spawnX": 1120, "spawnY": 480 },
+      { "id": "p_riv_market", "label": "North to Village Market", "x": 960, "y": 40, "width": 160, "height": 60, "targetZone": "village_market", "spawnX": 960, "spawnY": 770 }
+    ],
+    "interactives": [
+      { "id": "riv_bench", "kind": "bench", "label": "Stone Ghat Steps (Rest)", "x": 580, "y": 560 },
+      { "id": "riv_easel", "kind": "easel", "label": "Paint Riverbank Landscape", "x": 810, "y": 550 }
+    ],
+    "collectibles": [
+      { "id": "col_riv_terracotta", "itemId": "pigment_terracotta", "quantity": 2, "x": 420, "y": 590, "label": "Red River Clay" },
+      { "id": "col_riv_verdigris", "itemId": "pigment_verdigris", "quantity": 1, "x": 1060, "y": 580, "label": "Moss Pigment" }
+    ],
+    "props": [
+      { "kind": "bridge", "x": 660, "y": 660, "w": 110, "h": 140, "solid": false },
+      { "kind": "boat", "x": 360, "y": 730, "w": 110, "h": 55, "solid": true },
+      { "kind": "peepal_tree", "x": 280, "y": 290, "w": 130, "h": 120, "solid": true },
+      { "kind": "palm_tree", "x": 1020, "y": 320, "w": 90, "h": 130, "solid": true },
+      { "kind": "flowers", "x": 490, "y": 420 },
+      { "kind": "rock", "x": 910, "y": 590, "w": 55, "h": 40, "solid": true }
+    ]
+  },
+  {
+    "id": "forest_hills",
+    "name": "Forest Hills",
+    "subtitle": "Sal canopies, wild indigo shrubs, and the winding hill trail",
+    "isPalaceSubArea": false,
+    "width": 1360,
+    "height": 980,
+    "groundTheme": "forest_moss",
+    "ambientProfile": "forest",
+    "defaultSpawnX": 240,
+    "defaultSpawnY": 830,
+    "portals": [
+      { "id": "p_for_village", "label": "South to Devgarh Village", "x": 240, "y": 910, "width": 160, "height": 60, "targetZone": "devgarh_village", "spawnX": 220, "spawnY": 130 },
+      { "id": "p_for_palace", "label": "East to Hilltop Palace", "x": 1290, "y": 460, "width": 60, "height": 160, "targetZone": "royal_palace", "spawnX": 140, "spawnY": 480 }
+    ],
+    "interactives": [
+      { "id": "for_bench", "kind": "bench", "label": "Mossy Overlook Log", "x": 710, "y": 470 }
+    ],
+    "collectibles": [
+      { "id": "col_for_indigo", "itemId": "pigment_indigo", "quantity": 2, "x": 480, "y": 320, "label": "Wild Indigo Leaves" },
+      { "id": "col_for_charcoal", "itemId": "pigment_charcoal", "quantity": 2, "x": 980, "y": 260, "label": "Charred Sal Twig" },
+      { "id": "col_for_ochre", "itemId": "pigment_ochre", "quantity": 1, "x": 890, "y": 730, "label": "Ochre Hillside Stone" }
+    ],
+    "props": [
+      { "kind": "banyan_tree", "x": 380, "y": 240, "w": 150, "h": 140, "solid": true },
+      { "kind": "peepal_tree", "x": 850, "y": 240, "w": 130, "h": 120, "solid": true },
+      { "kind": "peepal_tree", "x": 540, "y": 640, "w": 130, "h": 120, "solid": true },
+      { "kind": "rock", "x": 690, "y": 360, "w": 75, "h": 55, "solid": true },
+      { "kind": "rock", "x": 1080, "y": 690, "w": 80, "h": 55, "solid": true },
+      { "kind": "flowers", "x": 620, "y": 510 }
+    ]
+  },
+  {
+    "id": "royal_palace",
+    "name": "Royal Palace",
+    "subtitle": "Carved 15th-century sandstone bastions overlooking Devgarh",
+    "isPalaceSubArea": false,
+    "width": 1300,
+    "height": 920,
+    "groundTheme": "palace_sandstone",
+    "ambientProfile": "palace",
+    "defaultSpawnX": 640,
+    "defaultSpawnY": 780,
+    "portals": [
+      { "id": "p_pal_village", "label": "South to Devgarh Village", "x": 640, "y": 850, "width": 180, "height": 60, "targetZone": "devgarh_village", "spawnX": 700, "spawnY": 130 },
+      { "id": "p_pal_forest", "label": "West to Forest Hills", "x": 40, "y": 480, "width": 60, "height": 160, "targetZone": "forest_hills", "spawnX": 1180, "spawnY": 460 },
+      { "id": "p_pal_temple", "label": "East to Old Temple", "x": 1230, "y": 650, "width": 60, "height": 150, "targetZone": "old_temple", "spawnX": 140, "spawnY": 320 },
+      { "id": "p_pal_courtyard", "label": "Enter Royal Courtyard", "x": 650, "y": 170, "width": 140, "height": 70, "targetZone": "royal_courtyard", "spawnX": 500, "spawnY": 640, "requiredFlag": "palace_gate_open", "lockedMessage": "The heavy iron palace gate is latched. Speak with Hariram or find the Brass Lotus Key at the Old Temple." }
+    ],
+    "interactives": [
+      { "id": "pal_easel", "kind": "easel", "label": "Sketch Palace Silhouette", "x": 410, "y": 510 },
+      { "id": "pal_bench", "kind": "bench", "label": "Sandstone Rampart Parapet", "x": 920, "y": 540 }
+    ],
+    "collectibles": [
+      { "id": "col_pal_marigold", "itemId": "gift_marigold_garland", "quantity": 1, "x": 320, "y": 350, "label": "Wild Hill Flowers" }
+    ],
+    "props": [
+      { "kind": "palace_gate", "x": 650, "y": 130, "w": 320, "h": 130, "label": "15th-Century Sandstone Gate", "solid": true },
+      { "kind": "palace_pillar", "x": 360, "y": 290, "w": 56, "h": 90, "solid": true },
+      { "kind": "palace_pillar", "x": 940, "y": 290, "w": 56, "h": 90, "solid": true },
+      { "kind": "peepal_tree", "x": 210, "y": 640, "w": 120, "h": 110, "solid": true },
+      { "kind": "flowers", "x": 830, "y": 360 }
+    ]
+  },
+  {
+    "id": "old_temple",
+    "name": "Old Temple",
+    "subtitle": "Carved stone mandapa scented with marigold and sandalwood",
+    "isPalaceSubArea": false,
+    "width": 1100,
+    "height": 860,
+    "groundTheme": "temple_stone",
+    "ambientProfile": "temple",
+    "defaultSpawnX": 180,
+    "defaultSpawnY": 720,
+    "portals": [
+      { "id": "p_tem_village", "label": "South-West to Devgarh Village", "x": 160, "y": 790, "width": 160, "height": 60, "targetZone": "devgarh_village", "spawnX": 1220, "spawnY": 150 },
+      { "id": "p_tem_palace", "label": "West to Hilltop Palace", "x": 40, "y": 320, "width": 60, "height": 150, "targetZone": "royal_palace", "spawnX": 1140, "spawnY": 650 }
+    ],
+    "interactives": [
+      { "id": "tem_shrine", "kind": "shrine", "label": "Inspect Ancient Stone Mandapa", "x": 550, "y": 260 },
+      { "id": "tem_bench", "kind": "bench", "label": "Temple Courtyard Steps", "x": 820, "y": 540 }
+    ],
+    "collectibles": [
+      { "id": "col_tem_saffron", "itemId": "pigment_saffron", "quantity": 2, "x": 760, "y": 320, "label": "Temple Marigold Dye" },
+      { "id": "col_tem_key", "itemId": "relic_palace_key", "quantity": 1, "x": 550, "y": 360, "label": "Brass Lotus Key" }
+    ],
+    "props": [
+      { "kind": "temple_shrine", "x": 550, "y": 180, "w": 210, "h": 140, "label": "15th-Century Temple", "solid": true },
+      { "kind": "peepal_tree", "x": 270, "y": 240, "w": 130, "h": 120, "solid": true },
+      { "kind": "well", "x": 860, "y": 290, "w": 75, "h": 75, "solid": true },
+      { "kind": "flowers", "x": 420, "y": 430 },
+      { "kind": "flowers", "x": 680, "y": 430 }
+    ]
+  },
+
+  {
+    "id": "royal_courtyard",
+    "name": "Royal Courtyard",
+    "subtitle": "Palace Interior · Overgrown lotus fountain & jharokha arches",
+    "isPalaceSubArea": true,
+    "width": 1040,
+    "height": 780,
+    "groundTheme": "palace_sandstone",
+    "ambientProfile": "palace",
+    "defaultSpawnX": 520,
+    "defaultSpawnY": 650,
+    "portals": [
+      { "id": "pc_exit", "label": "Exit to Palace Grounds", "x": 520, "y": 730, "width": 140, "height": 50, "targetZone": "royal_palace", "spawnX": 650, "spawnY": 270 },
+      { "id": "pc_library", "label": "West Arch · Abandoned Library", "x": 45, "y": 390, "width": 60, "height": 140, "targetZone": "abandoned_library", "spawnX": 900, "spawnY": 390 },
+      { "id": "pc_gardens", "label": "East Arch · Royal Gardens", "x": 995, "y": 390, "width": 60, "height": 140, "targetZone": "royal_gardens", "spawnX": 130, "spawnY": 390 },
+      { "id": "pc_bedroom", "label": "North Stair · King's Bedroom", "x": 520, "y": 45, "width": 140, "height": 55, "targetZone": "kings_bedroom", "spawnX": 520, "spawnY": 640, "requiredFlag": "puzzle_courtyard_solved", "lockedMessage": "The northern carved doors stay sealed until the Lotus Fountain channels are aligned." }
+    ],
+    "interactives": [
+      { "id": "int_puz_courtyard", "kind": "puzzle", "label": "Lotus Fountain Water Channels", "x": 520, "y": 380, "dataId": "puzzle_courtyard" },
+      { "id": "int_ins_courtyard", "kind": "inscription", "label": "Courtyard Arch Inscription (1462 CE)", "x": 320, "y": 220, "dataId": "ins_courtyard" },
+      { "id": "int_easel_courtyard", "kind": "easel", "label": "Paint Lotus Courtyard", "x": 740, "y": 530 }
+    ],
+    "collectibles": [
+      { "id": "col_pc_scroll", "itemId": "relic_scroll_fragment", "quantity": 1, "x": 220, "y": 570, "label": "Sandstone Scroll Fragment" }
+    ],
+    "props": [
+      { "kind": "palace_fountain", "x": 520, "y": 380, "w": 130, "h": 110, "solid": true },
+      { "kind": "palace_pillar", "x": 230, "y": 210, "w": 54, "h": 86, "solid": true },
+      { "kind": "palace_pillar", "x": 810, "y": 210, "w": 54, "h": 86, "solid": true },
+      { "kind": "flowers", "x": 380, "y": 540 }
+    ]
+  },
+  {
+    "id": "abandoned_library",
+    "name": "Abandoned Library",
+    "subtitle": "Palace Interior · Dusty palm-leaf manuscripts & teakwood shelves",
+    "isPalaceSubArea": true,
+    "width": 1000,
+    "height": 760,
+    "groundTheme": "palace_sandstone",
+    "ambientProfile": "palace",
+    "defaultSpawnX": 880,
+    "defaultSpawnY": 390,
+    "portals": [
+      { "id": "pl_courtyard", "label": "East to Royal Courtyard", "x": 950, "y": 390, "width": 55, "height": 140, "targetZone": "royal_courtyard", "spawnX": 140, "spawnY": 390 },
+      { "id": "pl_archives", "label": "North Alcove · Secret Archives", "x": 500, "y": 45, "width": 140, "height": 55, "targetZone": "secret_archives", "spawnX": 500, "spawnY": 630, "requiredFlag": "puzzle_library_solved", "lockedMessage": "A hidden teakwood bookcase bars the Secret Archives. Solve the Manuscript Cipher." }
+    ],
+    "interactives": [
+      { "id": "int_puz_library", "kind": "puzzle", "label": "Scholar's Manuscript Cipher", "x": 490, "y": 360, "dataId": "puzzle_library" },
+      { "id": "int_ins_library", "kind": "inscription", "label": "Catalog of the Guild of Painters", "x": 250, "y": 250, "dataId": "ins_library" }
+    ],
+    "collectibles": [
+      { "id": "col_pl_indigo", "itemId": "pigment_indigo", "quantity": 1, "x": 210, "y": 560, "label": "Dried Lapis & Indigo Jar" },
+      { "id": "col_pl_scroll", "itemId": "relic_scroll_fragment", "quantity": 1, "x": 740, "y": 590, "label": "Chronicle Fragment" }
+    ],
+    "props": [
+      { "kind": "palace_bookshelf", "x": 220, "y": 190, "w": 150, "h": 70, "solid": true },
+      { "kind": "palace_bookshelf", "x": 760, "y": 190, "w": 150, "h": 70, "solid": true },
+      { "kind": "palace_bookshelf", "x": 220, "y": 480, "w": 150, "h": 70, "solid": true }
+    ]
+  },
+  {
+    "id": "kings_bedroom",
+    "name": "King's Bedroom",
+    "subtitle": "Palace Interior · Faded frescoes & Raja Suryadev's carved pavilion",
+    "isPalaceSubArea": true,
+    "width": 1000,
+    "height": 760,
+    "groundTheme": "palace_sandstone",
+    "ambientProfile": "palace",
+    "defaultSpawnX": 500,
+    "defaultSpawnY": 630,
+    "portals": [
+      { "id": "pk_courtyard", "label": "South to Royal Courtyard", "x": 500, "y": 715, "width": 140, "height": 50, "targetZone": "royal_courtyard", "spawnX": 520, "spawnY": 130 },
+      { "id": "pk_observatory", "label": "Spiral Stair · Forgotten Observatory", "x": 500, "y": 45, "width": 140, "height": 55, "targetZone": "forgotten_observatory", "spawnX": 500, "spawnY": 630, "requiredFlag": "puzzle_bedroom_solved", "lockedMessage": "The spiral stair hatch to the Observatory requires the Fresco Mosaic Order." }
+    ],
+    "interactives": [
+      { "id": "int_puz_bedroom", "kind": "puzzle", "label": "Royal Fresco Mosaic Wall", "x": 320, "y": 240, "dataId": "puzzle_bedroom" },
+      { "id": "int_ins_bedroom", "kind": "inscription", "label": "Raja Suryadev's Diary Plaque", "x": 690, "y": 270, "dataId": "ins_bedroom" }
+    ],
+    "collectibles": [
+      { "id": "col_pk_saffron", "itemId": "pigment_saffron", "quantity": 1, "x": 760, "y": 540, "label": "Royal Saffron Vial" }
+    ],
+    "props": [
+      { "kind": "palace_bed", "x": 500, "y": 270, "w": 150, "h": 110, "solid": true },
+      { "kind": "palace_pillar", "x": 200, "y": 460, "w": 54, "h": 86, "solid": true },
+      { "kind": "palace_pillar", "x": 800, "y": 460, "w": 54, "h": 86, "solid": true }
+    ]
+  },
+  {
+    "id": "royal_gardens",
+    "name": "Royal Gardens",
+    "subtitle": "Palace Interior · Wild bougainvillea, stone channels & jasmine beds",
+    "isPalaceSubArea": true,
+    "width": 1020,
+    "height": 760,
+    "groundTheme": "forest_moss",
+    "ambientProfile": "forest",
+    "defaultSpawnX": 140,
+    "defaultSpawnY": 390,
+    "portals": [
+      { "id": "pg_courtyard", "label": "West to Royal Courtyard", "x": 45, "y": 390, "width": 55, "height": 140, "targetZone": "royal_courtyard", "spawnX": 910, "spawnY": 390 },
+      { "id": "pg_temple", "label": "North Gate · Ancient Temple", "x": 510, "y": 45, "width": 140, "height": 55, "targetZone": "ancient_temple", "spawnX": 500, "spawnY": 630, "requiredFlag": "puzzle_gardens_solved", "lockedMessage": "Thorny jasmine vines and a floral lock seal the Ancient Temple archway." }
+    ],
+    "interactives": [
+      { "id": "int_puz_gardens", "kind": "puzzle", "label": "Four-Season Botanical Pedestal", "x": 520, "y": 370, "dataId": "puzzle_gardens" },
+      { "id": "int_ins_gardens", "kind": "inscription", "label": "Gardener's Copper Plaque", "x": 760, "y": 250, "dataId": "ins_gardens" },
+      { "id": "int_bench_gardens", "kind": "bench", "label": "Marble Garden Pavilion", "x": 280, "y": 560 }
+    ],
+    "collectibles": [
+      { "id": "col_pg_verdigris", "itemId": "pigment_verdigris", "quantity": 2, "x": 790, "y": 540, "label": "Royal Garden Fern Dye" }
+    ],
+    "props": [
+      { "kind": "banyan_tree", "x": 270, "y": 230, "w": 135, "h": 125, "solid": true },
+      { "kind": "flowers", "x": 430, "y": 520 },
+      { "kind": "flowers", "x": 650, "y": 520 },
+      { "kind": "palace_fountain", "x": 520, "y": 370, "w": 110, "h": 95, "solid": true }
+    ]
+  },
+  {
+    "id": "ancient_temple",
+    "name": "Ancient Temple",
+    "subtitle": "Palace Interior · Hanging bronze bells & sunken sanctum steps",
+    "isPalaceSubArea": true,
+    "width": 1000,
+    "height": 760,
+    "groundTheme": "temple_stone",
+    "ambientProfile": "temple",
+    "defaultSpawnX": 500,
+    "defaultSpawnY": 630,
+    "portals": [
+      { "id": "pat_gardens", "label": "South to Royal Gardens", "x": 500, "y": 715, "width": 140, "height": 50, "targetZone": "royal_gardens", "spawnX": 510, "spawnY": 130 },
+      { "id": "pat_underground", "label": "West Steps · Underground Passage", "x": 45, "y": 380, "width": 55, "height": 140, "targetZone": "underground_passage", "spawnX": 880, "spawnY": 380, "requiredFlag": "puzzle_temple_solved", "lockedMessage": "Sound the Ancient Temple bells in harmony to reveal the Underground Passage." }
+    ],
+    "interactives": [
+      { "id": "int_puz_temple", "kind": "puzzle", "label": "Chime the Bronze Resonance Bells", "x": 500, "y": 280, "dataId": "puzzle_temple" },
+      { "id": "int_ins_temple", "kind": "inscription", "label": "Sanctum Pillar Edict", "x": 750, "y": 380, "dataId": "ins_temple" }
+    ],
+    "collectibles": [
+      { "id": "col_pat_scroll", "itemId": "relic_scroll_fragment", "quantity": 1, "x": 240, "y": 520, "label": "Sanctum Verse Scroll" }
+    ],
+    "props": [
+      { "kind": "temple_shrine", "x": 500, "y": 190, "w": 190, "h": 130, "solid": true },
+      { "kind": "brazier", "x": 340, "y": 320, "w": 46, "h": 60, "solid": true },
+      { "kind": "brazier", "x": 660, "y": 320, "w": 46, "h": 60, "solid": true }
+    ]
+  },
+  {
+    "id": "underground_passage",
+    "name": "Underground Passage",
+    "subtitle": "Palace Interior · Torchlit sandstone vault beneath the hill",
+    "isPalaceSubArea": true,
+    "width": 1000,
+    "height": 760,
+    "groundTheme": "temple_stone",
+    "ambientProfile": "temple",
+    "defaultSpawnX": 880,
+    "defaultSpawnY": 380,
+    "portals": [
+      { "id": "pup_temple", "label": "East to Ancient Temple", "x": 955, "y": 380, "width": 55, "height": 140, "targetZone": "ancient_temple", "spawnX": 130, "spawnY": 380 },
+      { "id": "pup_archives", "label": "West Vault · Secret Archives", "x": 45, "y": 380, "width": 55, "height": 140, "targetZone": "secret_archives", "spawnX": 880, "spawnY": 380, "requiredFlag": "puzzle_underground_solved", "lockedMessage": "Light the passage braziers in dawn-to-midnight order to unseal the vault." }
+    ],
+    "interactives": [
+      { "id": "int_puz_underground", "kind": "puzzle", "label": "Stone Vault Brazier Mechanism", "x": 500, "y": 360, "dataId": "puzzle_underground" },
+      { "id": "int_ins_underground", "kind": "inscription", "label": "Mason's Hidden Warning", "x": 500, "y": 550, "dataId": "ins_underground" }
+    ],
+    "collectibles": [
+      { "id": "col_pup_charcoal", "itemId": "pigment_charcoal", "quantity": 2, "x": 300, "y": 240, "label": "Ancient Brazier Soot" }
+    ],
+    "props": [
+      { "kind": "brazier", "x": 320, "y": 360, "w": 46, "h": 60, "solid": true },
+      { "kind": "brazier", "x": 680, "y": 360, "w": 46, "h": 60, "solid": true },
+      { "kind": "palace_pillar", "x": 500, "y": 200, "w": 54, "h": 86, "solid": true }
+    ]
+  },
+  {
+    "id": "secret_archives",
+    "name": "Secret Archives",
+    "subtitle": "Palace Interior · Preserved royal watercolors & Devgarh's true charter",
+    "isPalaceSubArea": true,
+    "width": 1000,
+    "height": 760,
+    "groundTheme": "palace_sandstone",
+    "ambientProfile": "palace",
+    "defaultSpawnX": 500,
+    "defaultSpawnY": 630,
+    "portals": [
+      { "id": "psa_library", "label": "South to Abandoned Library", "x": 500, "y": 715, "width": 140, "height": 50, "targetZone": "abandoned_library", "spawnX": 500, "spawnY": 130 },
+      { "id": "psa_underground", "label": "East to Underground Passage", "x": 955, "y": 380, "width": 55, "height": 140, "targetZone": "underground_passage", "spawnX": 130, "spawnY": 380 }
+    ],
+    "interactives": [
+      { "id": "int_puz_archives", "kind": "puzzle", "label": "Royal Charter Steatite Chest", "x": 500, "y": 310, "dataId": "puzzle_archives" },
+      { "id": "int_ins_archives", "kind": "inscription", "label": "The 1471 Guild Manifesto", "x": 270, "y": 300, "dataId": "ins_archives" }
+    ],
+    "collectibles": [
+      { "id": "col_psa_seal", "itemId": "relic_royal_seal", "quantity": 1, "x": 730, "y": 320, "label": "Devgarh Royal Seal" }
+    ],
+    "props": [
+      { "kind": "palace_bookshelf", "x": 240, "y": 190, "w": 160, "h": 70, "solid": true },
+      { "kind": "palace_bookshelf", "x": 760, "y": 190, "w": 160, "h": 70, "solid": true }
+    ]
+  },
+  {
+    "id": "forgotten_observatory",
+    "name": "Forgotten Observatory",
+    "subtitle": "Palace Summit · Brass astrolabe & panoramic view of the 1996 valley",
+    "isPalaceSubArea": true,
+    "width": 1000,
+    "height": 760,
+    "groundTheme": "palace_sandstone",
+    "ambientProfile": "palace",
+    "defaultSpawnX": 500,
+    "defaultSpawnY": 630,
+    "portals": [
+      { "id": "pfo_bedroom", "label": "Down to King's Bedroom", "x": 500, "y": 715, "width": 140, "height": 50, "targetZone": "kings_bedroom", "spawnX": 500, "spawnY": 130 }
+    ],
+    "interactives": [
+      { "id": "int_puz_observatory", "kind": "puzzle", "label": "Brass Celestial Sundial", "x": 500, "y": 340, "dataId": "puzzle_observatory" },
+      { "id": "int_ins_observatory", "kind": "inscription", "label": "Star-Painter's Dedication", "x": 290, "y": 360, "dataId": "ins_observatory" },
+      { "id": "int_easel_observatory", "kind": "easel", "label": "Paint Observatory Panorama", "x": 720, "y": 360 }
+    ],
+    "collectibles": [
+      { "id": "col_pfo_indigo", "itemId": "pigment_indigo", "quantity": 2, "x": 760, "y": 210, "label": "Twilight Sky Pigment" }
+    ],
+    "props": [
+      { "kind": "palace_sundial", "x": 500, "y": 340, "w": 120, "h": 110, "solid": true },
+      { "kind": "palace_pillar", "x": 220, "y": 220, "w": 54, "h": 86, "solid": true },
+      { "kind": "palace_pillar", "x": 780, "y": 220, "w": 54, "h": 86, "solid": true }
+    ]
+  }
+]

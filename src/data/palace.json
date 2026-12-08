@@ -1,0 +1,208 @@
+{
+  "puzzles": [
+    {
+      "id": "puzzle_courtyard",
+      "areaId": "royal_courtyard",
+      "title": "Lotus Fountain Water Channels",
+      "puzzleType": "sequence",
+      "prompt": "Four carved stone spouts surround the dry lotus fountain. According to the Courtyard Inscription, water flows from where the sun rises to where the river sleeps.",
+      "clues": [
+        "1st: East Spout (Sunrise over the Temple)",
+        "2nd: North Spout (Hilltop Crown)",
+        "3rd: South Spout (River Valley)",
+        "4th: West Spout (Dusk in the Sal Forest)"
+      ],
+      "options": ["East Spout", "North Spout", "South Spout", "West Spout"],
+      "correctSequence": ["East Spout", "North Spout", "South Spout", "West Spout"],
+      "rewardFlag": "puzzle_courtyard_solved",
+      "unlocksAreaName": "King's Bedroom"
+    },
+    {
+      "id": "puzzle_library",
+      "areaId": "abandoned_library",
+      "title": "Scholar's Manuscript Cipher",
+      "puzzleType": "cipher",
+      "prompt": "Three palm-leaf folios rest on a revolving teak lectern. Arrange the founding elements of the 1468 Devgarh Guild of Painters.",
+      "clues": [
+        "First comes the earth that holds the pigment (Ochre Clay).",
+        "Second comes the water that carries the wash (River Dew).",
+        "Third comes the eye that remembers (Brush & Ink)."
+      ],
+      "options": ["Ochre Clay", "River Dew", "Brush & Ink", "Golden Crown"],
+      "correctSequence": ["Ochre Clay", "River Dew", "Brush & Ink"],
+      "rewardFlag": "puzzle_library_solved",
+      "unlocksAreaName": "Secret Archives"
+    },
+    {
+      "id": "puzzle_bedroom",
+      "areaId": "kings_bedroom",
+      "title": "Royal Fresco Mosaic Wall",
+      "puzzleType": "sequence",
+      "prompt": "Four sliding sandstone tiles depict Raja Suryadev's life before his abdication. Order them chronologically.",
+      "clues": [
+        "Youth: Painting beside Village Potters",
+        "Coronation: Crowned beneath the Banyan",
+        "Legacy: Chartering the Guild of Painters",
+        "Departure: Walking down to the Riverbank"
+      ],
+      "options": ["Painting beside Potters", "Crowned under Banyan", "Chartering Painters", "Walking to River"],
+      "correctSequence": ["Painting beside Potters", "Crowned under Banyan", "Chartering Painters", "Walking to River"],
+      "rewardFlag": "puzzle_bedroom_solved",
+      "unlocksAreaName": "Forgotten Observatory"
+    },
+    {
+      "id": "puzzle_gardens",
+      "areaId": "royal_gardens",
+      "title": "Four-Season Botanical Pedestal",
+      "puzzleType": "sequence",
+      "prompt": "Three botanical reliefs guard the vine-covered gate to the Ancient Temple. Press them in the order of India's agricultural year.",
+      "clues": [
+        "Summer Bloom (Marigold)",
+        "Monsoon Harvest (Paddy Rice)",
+        "Winter Grain (Golden Wheat)"
+      ],
+      "options": ["Marigold", "Paddy Rice", "Golden Wheat", "Dry Thorn"],
+      "correctSequence": ["Marigold", "Paddy Rice", "Golden Wheat"],
+      "rewardFlag": "puzzle_gardens_solved",
+      "unlocksAreaName": "Ancient Temple"
+    },
+    {
+      "id": "puzzle_temple",
+      "areaId": "ancient_temple",
+      "title": "Bronze Resonance Bells",
+      "puzzleType": "sequence",
+      "prompt": "Three hanging bronze bells cast different notes across the sanctum. Ring them from lowest earth note to highest sky note.",
+      "clues": [
+        "Deep Brass Bell (Sa)",
+        "Warm Copper Bell (Ga)",
+        "Clear Silver Bell (Pa)"
+      ],
+      "options": ["Deep Brass (Sa)", "Warm Copper (Ga)", "Clear Silver (Pa)"],
+      "correctSequence": ["Deep Brass (Sa)", "Warm Copper (Ga)", "Clear Silver (Pa)"],
+      "rewardFlag": "puzzle_temple_solved",
+      "unlocksAreaName": "Underground Passage"
+    },
+    {
+      "id": "puzzle_underground",
+      "areaId": "underground_passage",
+      "title": "Vault Brazier Alignment",
+      "puzzleType": "brazier",
+      "prompt": "Light the three stone braziers lining the underground passage from Dawn through Noon to Twilight.",
+      "clues": [
+        "Amber Dawn Brazier",
+        "Sunburst Noon Brazier",
+        "Indigo Twilight Brazier"
+      ],
+      "options": ["Amber Dawn", "Sunburst Noon", "Indigo Twilight", "Moonless Ash"],
+      "correctSequence": ["Amber Dawn", "Sunburst Noon", "Indigo Twilight"],
+      "rewardFlag": "puzzle_underground_solved",
+      "unlocksAreaName": "Secret Archives Vault"
+    },
+    {
+      "id": "puzzle_archives",
+      "areaId": "secret_archives",
+      "title": "Royal Charter Steatite Chest",
+      "puzzleType": "cipher",
+      "prompt": "Unlock the copper-bound chest holding the true 1471 land charter of Devgarh Village.",
+      "clues": [
+        "Who owns the hill? 'The Brush' (Art)",
+        "Who tends the soil? 'The Plough' (Villagers)",
+        "What binds them? 'The River' (Shared Water)"
+      ],
+      "options": ["The Brush", "The Plough", "The River", "The Sword"],
+      "correctSequence": ["The Brush", "The Plough", "The River"],
+      "rewardFlag": "puzzle_archives_solved",
+      "rewardItemId": "relic_royal_seal"
+    },
+    {
+      "id": "puzzle_observatory",
+      "areaId": "forgotten_observatory",
+      "title": "Brass Celestial Sundial",
+      "puzzleType": "sundial",
+      "prompt": "Align the brass astrolabe rings with the constellations recorded in 1471 above Devgarh.",
+      "clues": [
+        "Outer Ring: Monsoon Peacock",
+        "Middle Ring: Lotus Lantern",
+        "Inner Core: Hilltop Star"
+      ],
+      "options": ["Monsoon Peacock", "Lotus Lantern", "Hilltop Star"],
+      "correctSequence": ["Monsoon Peacock", "Lotus Lantern", "Hilltop Star"],
+      "rewardFlag": "puzzle_observatory_solved",
+      "rewardItemId": "pigment_saffron"
+    }
+  ],
+  "inscriptions": [
+    {
+      "id": "ins_courtyard",
+      "areaId": "royal_courtyard",
+      "title": "Courtyard Arch Inscription (1462 CE)",
+      "era": "15th Century · Reign of Raja Suryadev",
+      "text": "Let water trace the sun's path—first from the eastern shrine, ascending north to the crown, descending south toward the fields, and resting west at dusk.",
+      "historicalNote": "Contrary to Devendra's claims, the palace was built as an open cultural centre welcoming village artisans into its courtyard.",
+      "flagOnRead": "read_ins_courtyard"
+    },
+    {
+      "id": "ins_library",
+      "areaId": "abandoned_library",
+      "title": "Catalog of the Guild of Painters",
+      "era": "1468 CE",
+      "text": "Forty-two village painters—potters' daughters and weavers' sons—studied mineral washes here without caste or fee: Ochre Clay, River Dew, Brush & Ink.",
+      "historicalNote": "Dadi Amma's oral history was right: Devgarh was once renowned across central India for its watercolorists.",
+      "flagOnRead": "read_ins_library"
+    },
+    {
+      "id": "ins_bedroom",
+      "areaId": "kings_bedroom",
+      "title": "Raja Suryadev's Diary Plaque",
+      "era": "1470 CE",
+      "text": "I was happier grinding indigo beside the village potters than wearing velvet. Before I step down to the river, I leave the observatory open to anyone who paints the sky.",
+      "historicalNote": "The last ruler of the hilltop palace did not flee in war—he abdicated peacefully to live among Devgarh's artisans.",
+      "flagOnRead": "read_ins_bedroom"
+    },
+    {
+      "id": "ins_gardens",
+      "areaId": "royal_gardens",
+      "title": "Gardener's Copper Plaque",
+      "era": "1465 CE",
+      "text": "Marigold greets summer heat, paddy rice drinks the monsoon clouds, and golden wheat crowns the winter frost.",
+      "historicalNote": "The royal gardens served as a seed bank sharing drought-resistant varieties with Devgarh farmers.",
+      "flagOnRead": "read_ins_gardens"
+    },
+    {
+      "id": "ins_temple",
+      "areaId": "ancient_temple",
+      "title": "Sanctum Pillar Edict",
+      "era": "1459 CE",
+      "text": "From earth's deep brass to heart's warm copper and sky's clear silver—sound opens what fear closed.",
+      "historicalNote": "Musicians and painters collaborated here during monsoon recitals.",
+      "flagOnRead": "read_ins_temple"
+    },
+    {
+      "id": "ins_underground",
+      "areaId": "underground_passage",
+      "title": "Mason's Hidden Warning",
+      "era": "1471 CE",
+      "text": "When greedy collectors came for taxes, we hid the true Devgarh land charter beneath the library, lit by dawn, noon, and twilight.",
+      "historicalNote": "Explains why the Secret Archives were sealed behind the library and underground passage.",
+      "flagOnRead": "read_ins_underground"
+    },
+    {
+      "id": "ins_archives",
+      "areaId": "secret_archives",
+      "title": "The 1471 Guild Manifesto",
+      "era": "1471 CE",
+      "text": "Be it known forever: the hill belongs to the Brush, the valley belongs to the Plough, and neither landlord nor crown may enclose the shared River.",
+      "historicalNote": "Proof that Devgarh's farmlands and the palace ruins are common village heritage—completely undermining Devendra's threatened land seizure!",
+      "flagOnRead": "read_ins_archives"
+    },
+    {
+      "id": "ins_observatory",
+      "areaId": "forgotten_observatory",
+      "title": "Star-Painter's Dedication",
+      "era": "1472 CE",
+      "text": "Look beyond the palace walls, young painter. Every village rooftop holds a universe worth painting.",
+      "historicalNote": "Aarav recognizes his own grandfather's surname carved softly among the guild apprentices.",
+      "flagOnRead": "read_ins_observatory"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "wheat",
+    "name": "Wheat",
+    "seedItemId": "seed_wheat",
+    "harvestItemId": "crop_wheat",
+    "seasons": ["Winter", "Summer"],
+    "growthMinutes": 240,
+    "yieldMin": 2,
+    "yieldMax": 3,
+    "tintColor": "#E3B857",
+    "description": "Hardy golden grain planted across Devgarh's winter and dry fields."
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "seedItemId": "seed_tomato",
+    "harvestItemId": "crop_tomato",
+    "seasons": ["Summer", "Winter"],
+    "growthMinutes": 200,
+    "yieldMin": 2,
+    "yieldMax": 4,
+    "tintColor": "#D64933",
+    "description": "Sun-ripened desi tomatoes favored by Meera and village cooks."
+  },
+  {
+    "id": "potato",
+    "name": "Potato",
+    "seedItemId": "seed_potato",
+    "harvestItemId": "crop_potato",
+    "seasons": ["Winter", "Summer", "Monsoon"],
+    "growthMinutes": 180,
+    "yieldMin": 2,
+    "yieldMax": 4,
+    "tintColor": "#C79C63",
+    "description": "Reliable earthen tubers that grow well in every season."
+  },
+  {
+    "id": "onion",
+    "name": "Onion",
+    "seedItemId": "seed_onion",
+    "harvestItemId": "crop_onion",
+    "seasons": ["Summer", "Winter"],
+    "growthMinutes": 160,
+    "yieldMin": 2,
+    "yieldMax": 3,
+    "tintColor": "#A84A6F",
+    "description": "Sharp red onions needed for poha, pakoras, and market trade."
+  },
+  {
+    "id": "coriander",
+    "name": "Coriander",
+    "seedItemId": "seed_coriander",
+    "harvestItemId": "crop_coriander",
+    "seasons": ["Summer", "Monsoon", "Winter"],
+    "growthMinutes": 120,
+    "yieldMin": 3,
+    "yieldMax": 4,
+    "tintColor": "#4E8A57",
+    "description": "Fast-growing fragrant leaves used in almost every Indian dish."
+  },
+  {
+    "id": "rice",
+    "name": "Rice",
+    "seedItemId": "seed_rice",
+    "harvestItemId": "crop_rice",
+    "seasons": ["Monsoon", "Summer"],
+    "growthMinutes": 260,
+    "yieldMin": 3,
+    "yieldMax": 4,
+    "tintColor": "#97B866",
+    "description": "Lush paddy rice thriving when monsoon clouds roll over the hills."
+  },
+  {
+    "id": "chilli",
+    "name": "Chilli",
+    "seedItemId": "seed_chilli",
+    "harvestItemId": "crop_chilli",
+    "seasons": ["Monsoon", "Summer", "Winter"],
+    "growthMinutes": 190,
+    "yieldMin": 2,
+    "yieldMax": 4,
+    "tintColor": "#3C8043",
+    "description": "Bright green chillies prized at Shyamlal's tea stall and the bazaar."
+  }
+]

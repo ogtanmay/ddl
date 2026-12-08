@@ -1,0 +1,439 @@
+[
+  {
+    "id": "kabir",
+    "name": "Kabir",
+    "role": "Aarav's Childhood Friend",
+    "personality": "Playful, fiercely loyal, curious about old ruins",
+    "homeZone": "devgarh_village",
+    "important": true,
+    "favoriteGifts": ["dish_samosa", "dish_jalebi", "crop_chilli"],
+    "appearance": { "skin": "#C88A65", "hair": "#1E1612", "top": "#3B6B8C", "bottom": "#4A3C31", "accent": "#D99B26", "style": "kurta", "headwear": "none" },
+    "schedule": {
+      "morning": { "zone": "devgarh_village", "x": 580, "y": 530, "activity": "Waiting near the Banyan tree" },
+      "afternoon": { "zone": "riverbank", "x": 510, "y": 540, "activity": "Skipping stones by the ghat" },
+      "evening": { "zone": "village_market", "x": 570, "y": 360, "activity": "Snacking at Shyamlal's tea stall" },
+      "night": { "zone": "devgarh_village", "x": 470, "y": 820, "activity": "Resting outside his home" }
+    },
+    "storyInvolvement": "Guides Aarav up to the hilltop palace and rallies village youth for the Chapter 3 Fair.",
+    "personalQuestId": "q_kabir_kite"
+  },
+  {
+    "id": "saira",
+    "name": "Saira",
+    "role": "Young Village Artist",
+    "personality": "Observant, poetic, fiercely determined to paint",
+    "homeZone": "devgarh_village",
+    "important": true,
+    "favoriteGifts": ["pigment_indigo", "pigment_saffron", "dish_chai"],
+    "portraitImage": "/src/assets/images/portrait_saira_1796699309761.jpg",
+    "appearance": { "skin": "#D69B78", "hair": "#1A1412", "top": "#344B6E", "bottom": "#3E587D", "accent": "#D99B26", "style": "salwar", "headwear": "bindi" },
+    "schedule": {
+      "morning": { "zone": "riverbank", "x": 760, "y": 510, "activity": "Sketching river mist" },
+      "afternoon": { "zone": "royal_palace", "x": 450, "y": 540, "activity": "Studying 15th-century arches" },
+      "evening": { "zone": "devgarh_village", "x": 690, "y": 490, "activity": "Comparing sketchbooks with Aarav" },
+      "night": { "zone": "devgarh_village", "x": 540, "y": 330, "activity": "Writing notes by lantern light" }
+    },
+    "storyInvolvement": "Mentors Aarav in watercolor pigment craft and helps prepare the Chapter 6 Regional Exhibition.",
+    "personalQuestId": "q_saira_pigments"
+  },
+  {
+    "id": "shyamlal",
+    "name": "Shyamlal",
+    "role": "Tea Shop Owner",
+    "personality": "Warm, philosophical, quietly carrying debt pressure",
+    "homeZone": "village_market",
+    "important": true,
+    "favoriteGifts": ["crop_coriander", "crop_chilli", "ing_tea_leaves"],
+    "portraitImage": "/src/assets/images/portrait_shyamlal_1796699308756.jpg",
+    "appearance": { "skin": "#C4835E", "hair": "#75706B", "top": "#F0E5D1", "bottom": "#5C493A", "accent": "#4A3A2E", "style": "vest", "headwear": "moustache" },
+    "schedule": {
+      "morning": { "zone": "village_market", "x": 520, "y": 330, "activity": "Boiling morning masala chai" },
+      "afternoon": { "zone": "village_market", "x": 540, "y": 340, "activity": "Serving bazaar traders" },
+      "evening": { "zone": "village_market", "x": 510, "y": 345, "activity": "Frying evening pakoras" },
+      "night": { "zone": "devgarh_village", "x": 920, "y": 500, "activity": "Walking home after closing the stall" }
+    },
+    "storyInvolvement": "Entrusts Aarav with managing the tea stall in Chapter 4 when he sprains his wrist.",
+    "personalQuestId": "q_shyamlal_kulhads"
+  },
+  {
+    "id": "dadi_amma",
+    "name": "Dadi Amma",
+    "role": "Village Historian",
+    "personality": "Sharp-witted, encyclopedic, deeply compassionate",
+    "homeZone": "devgarh_village",
+    "important": true,
+    "favoriteGifts": ["dish_khichdi", "gift_marigold_garland", "relic_scroll_fragment"],
+    "appearance": { "skin": "#B87C58", "hair": "#E6E2DC", "top": "#F2EAD8", "bottom": "#D99B26", "accent": "#C85A32", "style": "sari", "headwear": "glasses" },
+    "schedule": {
+      "morning": { "zone": "devgarh_village", "x": 530, "y": 350, "activity": "Sweeping her porch & recalling old songs" },
+      "afternoon": { "zone": "old_temple", "x": 470, "y": 420, "activity": "Tracing faded temple carvings" },
+      "evening": { "zone": "devgarh_village", "x": 630, "y": 460, "activity": "Telling stories under the Banyan" },
+      "night": { "zone": "devgarh_village", "x": 520, "y": 340, "activity": "Reading palm-leaf copies indoors" }
+    },
+    "storyInvolvement": "Decodes the 1471 Guild of Painters history across Chapters 2 and 5.",
+    "personalQuestId": "q_dadi_scrolls"
+  },
+  {
+    "id": "hariram",
+    "name": "Hariram",
+    "role": "Mysterious Palace Caretaker",
+    "personality": "Stoic, gentle, guardian of unspoken royal secrets",
+    "homeZone": "royal_palace",
+    "important": true,
+    "favoriteGifts": ["dish_chai", "gift_sandalwood_beads", "dish_poha"],
+    "appearance": { "skin": "#AD724E", "hair": "#C8C2B8", "top": "#7A583B", "bottom": "#E8DEC8", "accent": "#C85A32", "style": "elder", "headwear": "turban" },
+    "schedule": {
+      "morning": { "zone": "royal_palace", "x": 650, "y": 290, "activity": "Polishing the old iron gate" },
+      "afternoon": { "zone": "forest_hills", "x": 750, "y": 490, "activity": "Gathering fallen sal twigs" },
+      "evening": { "zone": "royal_palace", "x": 650, "y": 280, "activity": "Lighting brass lanterns at the arch" },
+      "night": { "zone": "old_temple", "x": 550, "y": 340, "activity": "Keeping quiet vigil" }
+    },
+    "storyInvolvement": "Opens the palace courtyard to Aarav in Chapter 2 and reveals his ancestor served Raja Suryadev.",
+    "personalQuestId": "q_hariram_lanterns"
+  },
+  {
+    "id": "raghav",
+    "name": "Raghav",
+    "role": "Aarav's Father",
+    "personality": "Hardworking, anxious about finances, secretly proud of Aarav",
+    "homeZone": "aarav_home",
+    "important": true,
+    "favoriteGifts": ["dish_aloo_paratha", "dish_dal_chawal", "crop_wheat"],
+    "appearance": { "skin": "#BA7A54", "hair": "#2E251F", "top": "#E8DFCE", "bottom": "#6B5642", "accent": "#8C5E3C", "style": "kurta", "headwear": "moustache" },
+    "schedule": {
+      "morning": { "zone": "farmlands", "x": 410, "y": 410, "activity": "Inspecting soil irrigation" },
+      "afternoon": { "zone": "village_market", "x": 810, "y": 430, "activity": "Negotiating grain prices" },
+      "evening": { "zone": "aarav_home", "x": 360, "y": 410, "activity": "Checking household ledgers" },
+      "night": { "zone": "aarav_home", "x": 270, "y": 290, "activity": "Resting inside cottage" }
+    },
+    "storyInvolvement": "Initially doubts painting can pay the bills, creating the core family conflict resolved by Chapter 6.",
+    "personalQuestId": "q_raghav_harvest"
+  },
+  {
+    "id": "meera",
+    "name": "Meera",
+    "role": "Aarav's Mother",
+    "personality": "Warm, resilient, feeds the whole neighborhood with grace",
+    "homeZone": "aarav_home",
+    "important": true,
+    "favoriteGifts": ["crop_tomato", "crop_coriander", "gift_marigold_garland"],
+    "appearance": { "skin": "#C98D68", "hair": "#1F1714", "top": "#C85A32", "bottom": "#D99B26", "accent": "#F5EFE2", "style": "sari", "headwear": "bindi" },
+    "schedule": {
+      "morning": { "zone": "aarav_home", "x": 630, "y": 280, "activity": "Preparing morning poha on the chulha" },
+      "afternoon": { "zone": "devgarh_village", "x": 320, "y": 400, "activity": "Chatting near the cottage garden" },
+      "evening": { "zone": "aarav_home", "x": 620, "y": 290, "activity": "Simmering evening dal" },
+      "night": { "zone": "aarav_home", "x": 540, "y": 320, "activity": "Tidying the kitchen" }
+    },
+    "storyInvolvement": "Teaches Aarav traditional Indian recipes and quietly defends his dream of painting.",
+    "personalQuestId": "q_meera_spices"
+  },
+  {
+    "id": "devendra",
+    "name": "Devendra",
+    "role": "Village Landlord",
+    "personality": "Calculating, status-obsessed, dismissive of village art",
+    "homeZone": "devgarh_village",
+    "important": true,
+    "favoriteGifts": ["dish_jalebi", "gift_sandalwood_beads", "crop_rice"],
+    "appearance": { "skin": "#CF9772", "hair": "#3A312C", "top": "#FAF4E8", "bottom": "#8A3324", "accent": "#D99B26", "style": "vest", "headwear": "moustache" },
+    "schedule": {
+      "morning": { "zone": "devgarh_village", "x": 1030, "y": 380, "activity": "Surveying the square from his haveli" },
+      "afternoon": { "zone": "farmlands", "x": 850, "y": 360, "activity": "Checking tenant farm boundaries" },
+      "evening": { "zone": "village_market", "x": 630, "y": 350, "activity": "Demanding stall rent at the bazaar" },
+      "night": { "zone": "devgarh_village", "x": 1010, "y": 360, "activity": "Locking haveli shutters" }
+    },
+    "storyInvolvement": "Threatens to enclose Devgarh's farmlands and Shyamlal's stall until Aarav uncovers the 1471 Charter.",
+    "personalQuestId": "q_devendra_ledger"
+  },
+  {
+    "id": "gopal",
+    "name": "Gopal",
+    "role": "Master Farmer",
+    "personality": "Patient, earthy, speaks in weather proverbs",
+    "homeZone": "farmlands",
+    "important": true,
+    "favoriteGifts": ["dish_poha", "dish_chai", "seed_rice"],
+    "appearance": { "skin": "#B3744F", "hair": "#473E37", "top": "#E3D6BF", "bottom": "#D4C6AE", "accent": "#4E7A58", "style": "dhoti", "headwear": "turban" },
+    "schedule": {
+      "morning": { "zone": "farmlands", "x": 960, "y": 360, "activity": "Sorting heirloom seeds by the shed" },
+      "afternoon": { "zone": "farmlands", "x": 640, "y": 670, "activity": "Tending irrigation furrows" },
+      "evening": { "zone": "village_market", "x": 450, "y": 420, "activity": "Drinking chai after field work" },
+      "night": { "zone": "farmlands", "x": 990, "y": 330, "activity": "Storing tools for tomorrow" }
+    },
+    "storyInvolvement": "Teaches Aarav soil preparation, seasonal crops, and rainfall rhythms.",
+    "personalQuestId": "q_gopal_monsoon"
+  },
+  {
+    "id": "kaveri",
+    "name": "Kaveri",
+    "role": "Village Potter",
+    "personality": "Focused, proud of her clay kulhads, generous",
+    "homeZone": "village_market",
+    "important": false,
+    "favoriteGifts": ["pigment_terracotta", "dish_chai"],
+    "appearance": { "skin": "#BD805B", "hair": "#211915", "top": "#B55D3C", "bottom": "#7D3E26", "accent": "#E8D7B9", "style": "sari", "headwear": "bindi" },
+    "schedule": {
+      "morning": { "zone": "riverbank", "x": 440, "y": 530, "activity": "Digging smooth red river clay" },
+      "afternoon": { "zone": "village_market", "x": 340, "y": 560, "activity": "Shaping clay kulhads at Potter's Corner" },
+      "evening": { "zone": "village_market", "x": 460, "y": 400, "activity": "Delivering cups to Shyamlal" },
+      "night": { "zone": "devgarh_village", "x": 760, "y": 760, "activity": "Resting near the southern lane" }
+    },
+    "storyInvolvement": "Supplies handmade clay cups for Shyamlal's tea stall and terracotta pigment for Aarav.",
+    "personalQuestId": "q_kaveri_clay"
+  },
+  {
+    "id": "bhimsen",
+    "name": "Bhimsen",
+    "role": "Woodworker & Cart-Maker",
+    "personality": "Gruff voice, kind eyes, reliable craftsman",
+    "homeZone": "devgarh_village",
+    "important": false,
+    "favoriteGifts": ["dish_pakora", "dish_samosa"],
+    "appearance": { "skin": "#A66A46", "hair": "#2B221D", "top": "#6D543E", "bottom": "#423326", "accent": "#C85A32", "style": "vest", "headwear": "moustache" },
+    "schedule": {
+      "morning": { "zone": "devgarh_village", "x": 850, "y": 700, "activity": "Mending cart wheels" },
+      "afternoon": { "zone": "forest_hills", "x": 460, "y": 520, "activity": "Selecting fallen teak timber" },
+      "evening": { "zone": "village_market", "x": 610, "y": 380, "activity": "Relaxing with evening samosas" },
+      "night": { "zone": "devgarh_village", "x": 840, "y": 710, "activity": "Packing up chisels" }
+    },
+    "storyInvolvement": "Builds wooden frames for Aarav's paintings and repairs the Village Fair stalls."
+  },
+  {
+    "id": "tara",
+    "name": "Tara",
+    "role": "Primary Schoolteacher",
+    "personality": "Encouraging, progressive, loves history and sketching",
+    "homeZone": "devgarh_village",
+    "important": false,
+    "favoriteGifts": ["dish_chai", "gift_marigold_garland"],
+    "appearance": { "skin": "#CE926D", "hair": "#1C1512", "top": "#4E7A58", "bottom": "#E8DEC8", "accent": "#D99B26", "style": "sari", "headwear": "glasses" },
+    "schedule": {
+      "morning": { "zone": "devgarh_village", "x": 740, "y": 460, "activity": "Teaching slate lessons under the Banyan" },
+      "afternoon": { "zone": "devgarh_village", "x": 580, "y": 370, "activity": "Reviewing history notes with Dadi Amma" },
+      "evening": { "zone": "riverbank", "x": 650, "y": 530, "activity": "Evening walk along the bridge" },
+      "night": { "zone": "devgarh_village", "x": 610, "y": 340, "activity": "Grading notebooks" }
+    },
+    "storyInvolvement": "Submits Aarav's portfolio to the District Youth Art Exhibition in Chapter 6."
+  },
+  {
+    "id": "viswanath",
+    "name": "Pandit Viswanath",
+    "role": "Old Temple Caretaker",
+    "personality": "Serene, gentle humor, preserves classical chants",
+    "homeZone": "old_temple",
+    "important": false,
+    "favoriteGifts": ["gift_marigold_garland", "gift_sandalwood_beads"],
+    "appearance": { "skin": "#C48A64", "hair": "#D4CFC7", "top": "#E39B4B", "bottom": "#FAF3E3", "accent": "#C85A32", "style": "dhoti", "headwear": "none" },
+    "schedule": {
+      "morning": { "zone": "old_temple", "x": 550, "y": 320, "activity": "Ringing morning temple bells" },
+      "afternoon": { "zone": "old_temple", "x": 760, "y": 470, "activity": "Tending temple marigolds" },
+      "evening": { "zone": "old_temple", "x": 540, "y": 330, "activity": "Lighting oil diyas" },
+      "night": { "zone": "old_temple", "x": 610, "y": 390, "activity": "Chanting evening peace prayers" }
+    },
+    "storyInvolvement": "Knows where the Brass Lotus Key fell and teaches Aarav the bell harmony of the palace."
+  },
+  {
+    "id": "munna",
+    "name": "Munna",
+    "role": "Kite-Flying Boy",
+    "personality": "Energetic, loud, always chasing lost kites",
+    "homeZone": "devgarh_village",
+    "important": false,
+    "favoriteGifts": ["dish_jalebi", "dish_pakora"],
+    "appearance": { "skin": "#BD7F5B", "hair": "#1C1512", "top": "#D99B26", "bottom": "#4A6580", "accent": "#C85A32", "style": "kurta", "headwear": "none" },
+    "schedule": {
+      "morning": { "zone": "farmlands", "x": 360, "y": 540, "activity": "Chasing dragonflies" },
+      "afternoon": { "zone": "devgarh_village", "x": 770, "y": 610, "activity": "Flying paper kites" },
+      "evening": { "zone": "village_market", "x": 660, "y": 620, "activity": "Begging for jalebi scraps" },
+      "night": { "zone": "devgarh_village", "x": 490, "y": 800, "activity": "Sleeping early" }
+    },
+    "storyInvolvement": "Often spots dropped trinkets and hidden paths first."
+  },
+  {
+    "id": "lata",
+    "name": "Lata",
+    "role": "Bazaar Seed & Spice Merchant",
+    "personality": "Quick with mental math, shrewd yet fair",
+    "homeZone": "village_market",
+    "important": false,
+    "favoriteGifts": ["crop_tomato", "dish_aloo_paratha"],
+    "appearance": { "skin": "#C48762", "hair": "#211915", "top": "#9E4668", "bottom": "#D99B26", "accent": "#FAF3E3", "style": "sari", "headwear": "bindi" },
+    "schedule": {
+      "morning": { "zone": "village_market", "x": 860, "y": 330, "activity": "Weighing cardamom & seeds" },
+      "afternoon": { "zone": "village_market", "x": 850, "y": 340, "activity": "Bargaining with farmers" },
+      "evening": { "zone": "village_market", "x": 840, "y": 350, "activity": "Counting brass weights" },
+      "night": { "zone": "devgarh_village", "x": 950, "y": 600, "activity": "Walking home with spice tins" }
+    },
+    "storyInvolvement": "Runs the main Devgarh Bazaar stall buying crops and selling seasonal seeds and pantry goods."
+  },
+  {
+    "id": "balram",
+    "name": "Balram",
+    "role": "Cattle Herder",
+    "personality": "Calm, gentle with animals, plays bamboo flute",
+    "homeZone": "farmlands",
+    "important": false,
+    "favoriteGifts": ["dish_dal_chawal", "crop_wheat"],
+    "appearance": { "skin": "#AD714E", "hair": "#2E251F", "top": "#E3D6BF", "bottom": "#5C493A", "accent": "#C85A32", "style": "dhoti", "headwear": "turban" },
+    "schedule": {
+      "morning": { "zone": "forest_hills", "x": 630, "y": 640, "activity": "Grazing cows near hill pasture" },
+      "afternoon": { "zone": "riverbank", "x": 310, "y": 540, "activity": "Watering cattle at the ghat" },
+      "evening": { "zone": "farmlands", "x": 890, "y": 760, "activity": "Leading cows home at sunset" },
+      "night": { "zone": "devgarh_village", "x": 360, "y": 820, "activity": "Tending the cowshed lantern" }
+    },
+    "storyInvolvement": "Watches the forest trails leading to the Royal Palace."
+  },
+  {
+    "id": "roshni",
+    "name": "Roshni",
+    "role": "Handloom Weaver",
+    "personality": "Artistic, soft-spoken, color-savvy",
+    "homeZone": "devgarh_village",
+    "important": false,
+    "favoriteGifts": ["pigment_indigo", "pigment_verdigris"],
+    "appearance": { "skin": "#CF9571", "hair": "#1E1612", "top": "#3B7A75", "bottom": "#C85A32", "accent": "#FAF3E3", "style": "sari", "headwear": "bindi" },
+    "schedule": {
+      "morning": { "zone": "devgarh_village", "x": 910, "y": 640, "activity": "Spinning dyed cotton threads" },
+      "afternoon": { "zone": "village_market", "x": 740, "y": 640, "activity": "Displaying handloom dupattas" },
+      "evening": { "zone": "devgarh_village", "x": 890, "y": 660, "activity": "Dyeing fabric in earthen vats" },
+      "night": { "zone": "devgarh_village", "x": 900, "y": 690, "activity": "Folding looms" }
+    },
+    "storyInvolvement": "Shares natural dye recipes that help Aarav grind authentic watercolor pigments."
+  },
+  {
+    "id": "sundar",
+    "name": "Sundar",
+    "role": "River Boatman",
+    "personality": "Wry humor, knows every eddy of the river",
+    "homeZone": "riverbank",
+    "important": false,
+    "favoriteGifts": ["dish_pakora", "dish_chai"],
+    "appearance": { "skin": "#9E6443", "hair": "#4A423C", "top": "#6B8E9B", "bottom": "#423326", "accent": "#E8DEC8", "style": "kurta", "headwear": "scarf" },
+    "schedule": {
+      "morning": { "zone": "riverbank", "x": 360, "y": 600, "activity": "Mooring the wooden rowboat" },
+      "afternoon": { "zone": "riverbank", "x": 650, "y": 590, "activity": "Watching dragonflies from the bridge" },
+      "evening": { "zone": "village_market", "x": 420, "y": 440, "activity": "Sharing river tales at the tea stall" },
+      "night": { "zone": "riverbank", "x": 380, "y": 590, "activity": "Tying lanterns to his boat" }
+    },
+    "storyInvolvement": "Helps Aarav notice old submerged masonry steps connecting the palace to the river."
+  },
+  {
+    "id": "champa",
+    "name": "Champa",
+    "role": "Flower Garland Weaver",
+    "personality": "Cheerful, superstitious in a sweet way, early riser",
+    "homeZone": "old_temple",
+    "important": false,
+    "favoriteGifts": ["crop_coriander", "dish_jalebi"],
+    "appearance": { "skin": "#C88C66", "hair": "#1C1512", "top": "#E3682B", "bottom": "#4E7A58", "accent": "#F7C548", "style": "sari", "headwear": "bindi" },
+    "schedule": {
+      "morning": { "zone": "old_temple", "x": 410, "y": 480, "activity": "Stringing fresh marigold garlands" },
+      "afternoon": { "zone": "village_market", "x": 690, "y": 460, "activity": "Selling garlands near the notice board" },
+      "evening": { "zone": "old_temple", "x": 450, "y": 510, "activity": "Decorating temple pillars" },
+      "night": { "zone": "devgarh_village", "x": 1080, "y": 530, "activity": "Preparing baskets for dawn" }
+    },
+    "storyInvolvement": "Decorates the Village Fair and shows Aarav how to press marigold saffron dye."
+  },
+  {
+    "id": "vikram",
+    "name": "Vikram",
+    "role": "Village Postman",
+    "personality": "Fast-talking, proud of his brass bicycle bell, well-read",
+    "homeZone": "devgarh_village",
+    "important": false,
+    "favoriteGifts": ["dish_samosa", "dish_chai"],
+    "appearance": { "skin": "#BD825D", "hair": "#241C17", "top": "#8C7A5B", "bottom": "#5C4E38", "accent": "#C85A32", "style": "vest", "headwear": "moustache" },
+    "schedule": {
+      "morning": { "zone": "devgarh_village", "x": 960, "y": 450, "activity": "Sorting 1996 inland letters" },
+      "afternoon": { "zone": "village_market", "x": 720, "y": 510, "activity": "Delivering newspapers at the market" },
+      "evening": { "zone": "aarav_home", "x": 420, "y": 540, "activity": "Dropping by Aarav's lane" },
+      "night": { "zone": "devgarh_village", "x": 710, "y": 490, "activity": "Chatting at the banyan" }
+    },
+    "storyInvolvement": "Delivers the crucial Chapter 6 letter inviting Aarav to the Regional Art Exhibition."
+  },
+  {
+    "id": "naina",
+    "name": "Naina",
+    "role": "Folk Singer & Flautist",
+    "personality": "Dreamy, soulful, hums monsoon ragas",
+    "homeZone": "forest_hills",
+    "important": false,
+    "favoriteGifts": ["dish_poha", "pigment_saffron"],
+    "appearance": { "skin": "#D19773", "hair": "#1A1412", "top": "#8C4A6E", "bottom": "#E8DEC8", "accent": "#D99B26", "style": "salwar", "headwear": "bindi" },
+    "schedule": {
+      "morning": { "zone": "forest_hills", "x": 700, "y": 510, "activity": "Practicing bansuri melodies in the hills" },
+      "afternoon": { "zone": "old_temple", "x": 650, "y": 500, "activity": "Singing beside the temple steps" },
+      "evening": { "zone": "riverbank", "x": 790, "y": 560, "activity": "Playing twilight ragas by the water" },
+      "night": { "zone": "devgarh_village", "x": 670, "y": 510, "activity": "Humming under the banyan" }
+    },
+    "storyInvolvement": "Helps Aarav understand the three bell notes inside the Palace Ancient Temple."
+  },
+  {
+    "id": "hakim_yusuf",
+    "name": "Hakim Yusuf",
+    "role": "Herbalist & Pigment Grinder",
+    "personality": "Thoughtful, meticulous, loves botany and ink recipes",
+    "homeZone": "forest_hills",
+    "important": false,
+    "favoriteGifts": ["crop_coriander", "dish_khichdi"],
+    "appearance": { "skin": "#BA825D", "hair": "#D9D4CC", "top": "#FAF4E8", "bottom": "#5C4E3C", "accent": "#4E7A58", "style": "elder", "headwear": "glasses" },
+    "schedule": {
+      "morning": { "zone": "forest_hills", "x": 450, "y": 380, "activity": "Harvesting wild indigo & bark" },
+      "afternoon": { "zone": "village_market", "x": 980, "y": 510, "activity": "Grinding herbal powders" },
+      "evening": { "zone": "devgarh_village", "x": 620, "y": 490, "activity": "Debating history with Dadi Amma" },
+      "night": { "zone": "devgarh_village", "x": 580, "y": 360, "activity": "Compounding night salves" }
+    },
+    "storyInvolvement": "Reveals how 15th-century Devgarh artisans bound mineral pigments with neem gum."
+  },
+  {
+    "id": "gauri",
+    "name": "Gauri",
+    "role": "Village Dairy Keeper",
+    "personality": "Brisk, kind-hearted, always carrying gleaming brass cans",
+    "homeZone": "farmlands",
+    "important": false,
+    "favoriteGifts": ["crop_wheat", "dish_jalebi"],
+    "appearance": { "skin": "#C48963", "hair": "#211915", "top": "#4E7A58", "bottom": "#C85A32", "accent": "#FAF3E3", "style": "sari", "headwear": "bindi" },
+    "schedule": {
+      "morning": { "zone": "village_market", "x": 480, "y": 350, "activity": "Pouring fresh milk for Shyamlal" },
+      "afternoon": { "zone": "farmlands", "x": 880, "y": 460, "activity": "Tending green fodder" },
+      "evening": { "zone": "devgarh_village", "x": 330, "y": 480, "activity": "Delivering evening milk" },
+      "night": { "zone": "farmlands", "x": 960, "y": 350, "activity": "Washing brass milk vessels" }
+    },
+    "storyInvolvement": "Keeps Shyamlal's tea stall supplied with fresh morning milk."
+  },
+  {
+    "id": "madhav",
+    "name": "Madhav",
+    "role": "Retired Stone Mason",
+    "personality": "Reflective, reveres ancient sandstone joinery",
+    "homeZone": "royal_palace",
+    "important": false,
+    "favoriteGifts": ["dish_aloo_paratha", "dish_chai"],
+    "appearance": { "skin": "#AD724F", "hair": "#CFCAC2", "top": "#D9CBB2", "bottom": "#5C493A", "accent": "#8C5E3C", "style": "elder", "headwear": "moustache" },
+    "schedule": {
+      "morning": { "zone": "royal_palace", "x": 380, "y": 350, "activity": "Examining sandstone pillars" },
+      "afternoon": { "zone": "royal_palace", "x": 850, "y": 420, "activity": "Sketching arch proportions" },
+      "evening": { "zone": "devgarh_village", "x": 660, "y": 520, "activity": "Sharing chai stories under the banyan" },
+      "night": { "zone": "devgarh_village", "x": 790, "y": 430, "activity": "Resting on his porch" }
+    },
+    "storyInvolvement": "Explains the hidden masonry seams inside the Palace Underground Passage."
+  },
+  {
+    "id": "savitri",
+    "name": "Savitri",
+    "role": "Festival Feast Organizer",
+    "personality": "Warm, commanding organizer, refuses to let anyone leave hungry",
+    "homeZone": "village_market",
+    "important": false,
+    "favoriteGifts": ["crop_potato", "crop_onion", "dish_khichdi"],
+    "appearance": { "skin": "#C98D68", "hair": "#2E251F", "top": "#C85A32", "bottom": "#F2E2B8", "accent": "#4E7A58", "style": "sari", "headwear": "bindi" },
+    "schedule": {
+      "morning": { "zone": "village_market", "x": 710, "y": 510, "activity": "Coordinating fair decorations" },
+      "afternoon": { "zone": "devgarh_village", "x": 600, "y": 460, "activity": "Collecting festival recipes" },
+      "evening": { "zone": "village_market", "x": 650, "y": 420, "activity": "Supervising evening sweet frying" },
+      "night": { "zone": "devgarh_village", "x": 640, "y": 360, "activity": "Writing festival checklists" }
+    },
+    "storyInvolvement": "Leads the Chapter 3 Village Fair food and lantern preparations."
+  }
+]

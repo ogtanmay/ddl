@@ -1,0 +1,86 @@
+[
+  {
+    "id": "paint_banyan_dawn",
+    "title": "Morning Beneath the Banyan",
+    "locationHint": "Devgarh Village & Aarav's Home",
+    "requiredPigments": [
+      { "itemId": "pigment_ochre", "quantity": 1 },
+      { "itemId": "pigment_verdigris", "quantity": 1 }
+    ],
+    "paletteColors": ["#F2D184", "#4E7A58", "#C85A32", "#593825"],
+    "historicalInsight": "Painted from Aarav's childhood doorstep—capturing the 300-year-old banyan tree where villagers gather before sunrise.",
+    "chapterUnlock": 1,
+    "motif": "banyan_dawn"
+  },
+  {
+    "id": "paint_river_boats",
+    "title": "Boats at Red-Clay Ghat",
+    "locationHint": "Devgarh Riverbank",
+    "requiredPigments": [
+      { "itemId": "pigment_terracotta", "quantity": 1 },
+      { "itemId": "pigment_indigo", "quantity": 1 }
+    ],
+    "paletteColors": ["#5E829E", "#C85A32", "#E3B857", "#344B6E"],
+    "historicalInsight": "A study of the quiet ghat where 15th-century artisans once washed mineral pigments in the river.",
+    "chapterUnlock": 1,
+    "motif": "river_boats"
+  },
+  {
+    "id": "paint_palace_silhouette",
+    "title": "The Palace on the Misty Hill",
+    "locationHint": "Royal Palace Grounds",
+    "requiredPigments": [
+      { "itemId": "pigment_ochre", "quantity": 1 },
+      { "itemId": "pigment_charcoal", "quantity": 1 },
+      { "itemId": "pigment_indigo", "quantity": 1 }
+    ],
+    "paletteColors": ["#D9A441", "#344B6E", "#8C5E3C", "#2B1E16"],
+    "historicalInsight": "Aarav's breakthrough architectural wash showing how the sandstone bastions seem to grow directly out of the sal forest.",
+    "chapterUnlock": 2,
+    "motif": "palace_silhouette"
+  },
+  {
+    "id": "paint_devgarh_fair",
+    "title": "Lanterns of the Village Fair",
+    "locationHint": "Village Market & Fair",
+    "requiredPigments": [
+      { "itemId": "pigment_saffron", "quantity": 1 },
+      { "itemId": "pigment_terracotta", "quantity": 1 },
+      { "itemId": "pigment_ochre", "quantity": 1 }
+    ],
+    "paletteColors": ["#E3682B", "#D99B26", "#C85A32", "#4E7A58"],
+    "historicalInsight": "Painted for the Chapter 3 Village Fair—honoring the potters, tea-makers, and farmers who keep Devgarh alive.",
+    "chapterUnlock": 3,
+    "motif": "devgarh_fair"
+  },
+  {
+    "id": "paint_lotus_fountain",
+    "title": "Overgrown Lotus Courtyard",
+    "locationHint": "Royal Courtyard (Palace Interior)",
+    "requiredFlag": "puzzle_courtyard_solved",
+    "requiredPigments": [
+      { "itemId": "pigment_terracotta", "quantity": 1 },
+      { "itemId": "pigment_verdigris", "quantity": 1 },
+      { "itemId": "pigment_saffron", "quantity": 1 }
+    ],
+    "paletteColors": ["#C85A32", "#4E7A58", "#E3682B", "#D9B382"],
+    "historicalInsight": "Reveals the carved lotus fountain flowing again after five centuries of silence.",
+    "chapterUnlock": 4,
+    "motif": "lotus_fountain"
+  },
+  {
+    "id": "paint_royal_observatory",
+    "title": "Stars Above Devgarh, 1996",
+    "locationHint": "Forgotten Observatory (Palace Summit)",
+    "requiredFlag": "puzzle_observatory_solved",
+    "requiredPigments": [
+      { "itemId": "pigment_indigo", "quantity": 2 },
+      { "itemId": "pigment_saffron", "quantity": 1 },
+      { "itemId": "pigment_charcoal", "quantity": 1 }
+    ],
+    "paletteColors": ["#243552", "#D99B26", "#F2E2B8", "#344B6E"],
+    "historicalInsight": "Aarav's masterwork uniting the 15th-century guild star map with the warm lantern lights of his 1996 village below.",
+    "chapterUnlock": 5,
+    "motif": "royal_observatory"
+  }
+]

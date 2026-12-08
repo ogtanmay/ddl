@@ -1,0 +1,219 @@
+[
+  {
+    "id": "q_ch1_morning",
+    "title": "Chapter 1 · Morning in Devgarh",
+    "category": "Main",
+    "chapter": 1,
+    "giverNpcId": "meera",
+    "description": "Speak with your mother Meera in the kitchen, greet Kabir by the banyan tree, and visit Gopal on the Farmlands to help with a morning harvest.",
+    "objectives": [
+      { "id": "talk_meera", "description": "Speak with Meera at home", "type": "talk", "targetId": "meera", "requiredCount": 1 },
+      { "id": "talk_kabir", "description": "Meet Kabir in Devgarh Village", "type": "talk", "targetId": "kabir", "requiredCount": 1 },
+      { "id": "visit_farmlands", "description": "Walk down to the Farmlands", "type": "visit", "targetId": "farmlands", "requiredCount": 1 }
+    ],
+    "rewards": {
+      "rupees": 75,
+      "items": [
+        { "itemId": "seed_coriander", "quantity": 3 },
+        { "itemId": "seed_tomato", "quantity": 2 }
+      ],
+      "friendship": [
+        { "npcId": "meera", "amount": 10 },
+        { "npcId": "kabir", "amount": 10 }
+      ],
+      "advanceChapterTo": 2
+    }
+  },
+  {
+    "id": "q_ch2_palace_gate",
+    "title": "Chapter 2 · Forgotten Memories",
+    "category": "Main",
+    "chapter": 2,
+    "giverNpcId": "hariram",
+    "description": "Climb north past the Forest Hills to the Royal Palace. Speak with Hariram or locate the Brass Lotus Key at the Old Temple, then enter the Royal Courtyard and read the 1462 Arch Inscription.",
+    "objectives": [
+      { "id": "visit_palace", "description": "Reach the Royal Palace grounds", "type": "visit", "targetId": "royal_palace", "requiredCount": 1 },
+      { "id": "enter_courtyard", "description": "Unlock and enter the Royal Courtyard", "type": "visit", "targetId": "royal_courtyard", "requiredCount": 1 },
+      { "id": "read_courtyard_ins", "description": "Read the Courtyard Arch Inscription", "type": "flag", "targetId": "read_ins_courtyard", "requiredCount": 1 }
+    ],
+    "rewards": {
+      "rupees": 120,
+      "items": [{ "itemId": "pigment_indigo", "quantity": 2 }],
+      "friendship": [
+        { "npcId": "hariram", "amount": 15 },
+        { "npcId": "dadi_amma", "amount": 10 }
+      ],
+      "advanceChapterTo": 3
+    }
+  },
+  {
+    "id": "q_ch3_village_fair",
+    "title": "Chapter 3 · The Village Fair",
+    "category": "Main",
+    "chapter": 3,
+    "giverNpcId": "savitri",
+    "description": "Help Savitri and Saira prepare the Devgarh Fair! Cook a batch of Monsoon Pakora or Crisp Jalebi, paint 'Lanterns of the Village Fair', and talk to Savitri in the Village Market.",
+    "objectives": [
+      { "id": "cook_fair_dish", "description": "Cook Crisp Jalebi or Monsoon Pakora", "type": "cook", "targetId": "any", "requiredCount": 1 },
+      { "id": "paint_fair", "description": "Complete a watercolor painting in your Studio", "type": "paint", "targetId": "any", "requiredCount": 1 },
+      { "id": "report_savitri", "description": "Speak with Savitri at Village Market", "type": "talk", "targetId": "savitri", "requiredCount": 1 }
+    ],
+    "rewards": {
+      "rupees": 180,
+      "items": [{ "itemId": "pigment_saffron", "quantity": 2 }],
+      "friendship": [
+        { "npcId": "saira", "amount": 15 },
+        { "npcId": "savitri", "amount": 15 }
+      ],
+      "setFlags": { "village_fair_celebrated": true },
+      "advanceChapterTo": 4
+    }
+  },
+  {
+    "id": "q_ch4_tea_shop",
+    "title": "Chapter 4 · The Tea Shop",
+    "category": "Main",
+    "chapter": 4,
+    "giverNpcId": "shyamlal",
+    "description": "Shyamlal sprained his wrist before market rush! Help manage his Tea Stall in Village Market and serve at least 3 happy customers.",
+    "objectives": [
+      { "id": "talk_shyamlal_ch4", "description": "Offer to help Shyamlal at his Tea Stall", "type": "talk", "targetId": "shyamlal", "requiredCount": 1 },
+      { "id": "serve_customers", "description": "Serve 3 customers at Shyamlal's Tea Stall", "type": "serve_tea", "targetId": "any", "requiredCount": 3 }
+    ],
+    "rewards": {
+      "rupees": 220,
+      "items": [{ "itemId": "pigment_terracotta", "quantity": 2 }],
+      "friendship": [{ "npcId": "shyamlal", "amount": 20 }],
+      "setFlags": { "tea_shop_rescued": true },
+      "advanceChapterTo": 5
+    }
+  },
+  {
+    "id": "q_ch5_lost_kingdom",
+    "title": "Chapter 5 · The Lost Kingdom",
+    "category": "Main",
+    "chapter": 5,
+    "giverNpcId": "dadi_amma",
+    "description": "Devendra threatens to claim the hillside and village fields. Explore deep inside the Royal Palace to solve at least 3 ancient mechanisms and uncover the Secret Archives charter.",
+    "objectives": [
+      { "id": "solve_palace_3", "description": "Solve 3 Royal Palace environmental puzzles", "type": "solve_puzzle", "targetId": "any", "requiredCount": 3 },
+      { "id": "visit_archives", "description": "Reach the Secret Archives or Forgotten Observatory", "type": "flag", "targetId": "read_ins_archives", "requiredCount": 1 },
+      { "id": "show_dadi", "description": "Share the 1471 Charter discovery with Dadi Amma", "type": "talk", "targetId": "dadi_amma", "requiredCount": 1 }
+    ],
+    "rewards": {
+      "rupees": 300,
+      "items": [{ "itemId": "pigment_charcoal", "quantity": 2 }],
+      "friendship": [
+        { "npcId": "dadi_amma", "amount": 25 },
+        { "npcId": "raghav", "amount": 20 }
+      ],
+      "setFlags": { "charter_revealed": true },
+      "advanceChapterTo": 6
+    }
+  },
+  {
+    "id": "q_ch6_beyond_hills",
+    "title": "Chapter 6 · Beyond the Hills",
+    "category": "Main",
+    "chapter": 6,
+    "giverNpcId": "tara",
+    "description": "Postman Vikram brought an invitation to the Regional Watercolor Exhibition! Complete at least 3 paintings in your studio and speak with Tara or Saira to mount your exhibition.",
+    "objectives": [
+      { "id": "paint_three", "description": "Complete 3 watercolor paintings in your Studio", "type": "paint", "targetId": "any", "requiredCount": 3 },
+      { "id": "talk_raghav_ch6", "description": "Speak with your father Raghav", "type": "talk", "targetId": "raghav", "requiredCount": 1 },
+      { "id": "talk_tara_ch6", "description": "Present your portfolio to Tara or Saira", "type": "talk", "targetId": "tara", "requiredCount": 1 }
+    ],
+    "rewards": {
+      "rupees": 500,
+      "friendship": [
+        { "npcId": "saira", "amount": 25 },
+        { "npcId": "raghav", "amount": 25 }
+      ],
+      "setFlags": { "exhibition_ready": true }
+    }
+  },
+  {
+    "id": "q_gopal_monsoon",
+    "title": "Seeds of Devgarh",
+    "category": "Side",
+    "chapter": 1,
+    "giverNpcId": "gopal",
+    "description": "Till soil at the Farmlands, plant seeds, water them, and harvest 2 fresh crops to prove your green thumb to Gopal.",
+    "objectives": [
+      { "id": "harvest_two", "description": "Harvest 2 crops from the Farmlands", "type": "harvest", "targetId": "any", "requiredCount": 2 }
+    ],
+    "rewards": {
+      "rupees": 90,
+      "items": [{ "itemId": "seed_rice", "quantity": 3 }],
+      "friendship": [{ "npcId": "gopal", "amount": 15 }]
+    }
+  },
+  {
+    "id": "q_meera_spices",
+    "title": "Warmth of the Chulha",
+    "category": "Friendship",
+    "chapter": 1,
+    "giverNpcId": "meera",
+    "description": "Cook a comforting cup of Masala Chai or Kanda Poha at Meera's clay chulha inside Aarav's Home.",
+    "objectives": [
+      { "id": "cook_one", "description": "Cook any Indian recipe at home", "type": "cook", "targetId": "any", "requiredCount": 1 }
+    ],
+    "rewards": {
+      "rupees": 65,
+      "items": [
+        { "itemId": "ing_tea_leaves", "quantity": 3 },
+        { "itemId": "ing_milk", "quantity": 3 }
+      ],
+      "friendship": [{ "npcId": "meera", "amount": 15 }]
+    }
+  },
+  {
+    "id": "q_saira_pigments",
+    "title": "Colors of the Earth",
+    "category": "Friendship",
+    "chapter": 2,
+    "giverNpcId": "saira",
+    "description": "Forage natural pigments along the Riverbank and Forest Hills, then speak with Saira about mixing watercolors.",
+    "objectives": [
+      { "id": "collect_indigo", "description": "Gather Wild Indigo Wash in Forest Hills", "type": "collect", "targetId": "pigment_indigo", "requiredCount": 1 },
+      { "id": "talk_saira_pig", "description": "Share your pigments with Saira", "type": "talk", "targetId": "saira", "requiredCount": 1 }
+    ],
+    "rewards": {
+      "rupees": 110,
+      "items": [{ "itemId": "pigment_saffron", "quantity": 1 }],
+      "friendship": [{ "npcId": "saira", "amount": 20 }]
+    }
+  },
+  {
+    "id": "q_kaveri_clay",
+    "title": "Potter's Red Clay",
+    "category": "Daily",
+    "chapter": 1,
+    "giverNpcId": "kaveri",
+    "description": "Gather River Terracotta Clay along the Riverbank for Kaveri's afternoon kiln batch.",
+    "objectives": [
+      { "id": "collect_clay", "description": "Collect River Terracotta Clay", "type": "collect", "targetId": "pigment_terracotta", "requiredCount": 1 },
+      { "id": "talk_kaveri", "description": "Bring word to Kaveri at the Market", "type": "talk", "targetId": "kaveri", "requiredCount": 1 }
+    ],
+    "rewards": {
+      "rupees": 60,
+      "friendship": [{ "npcId": "kaveri", "amount": 12 }]
+    }
+  },
+  {
+    "id": "q_dadi_scrolls",
+    "title": "Chronicles of 1468",
+    "category": "Hidden",
+    "chapter": 2,
+    "giverNpcId": "dadi_amma",
+    "description": "Recover 2 Chronicle Scrolls hidden inside the abandoned halls of the Royal Palace for Dadi Amma's archive.",
+    "objectives": [
+      { "id": "collect_scrolls", "description": "Find 2 Chronicle Scrolls in the Palace", "type": "collect", "targetId": "relic_scroll_fragment", "requiredCount": 2 }
+    ],
+    "rewards": {
+      "rupees": 200,
+      "items": [{ "itemId": "gift_sandalwood_beads", "quantity": 1 }],
+      "friendship": [{ "npcId": "dadi_amma", "amount": 25 }]
+    }
+  }
+]

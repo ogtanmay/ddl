@@ -1,0 +1,130 @@
+[
+  {
+    "id": "chai",
+    "name": "Masala Chai",
+    "outputItemId": "dish_chai",
+    "ingredients": [
+      { "itemId": "ing_tea_leaves", "quantity": 1 },
+      { "itemId": "ing_milk", "quantity": 1 },
+      { "itemId": "ing_sugar", "quantity": 1 }
+    ],
+    "cookSeconds": 4,
+    "idealWindowStart": 0.55,
+    "idealWindowEnd": 0.85,
+    "baseSellPrice": 32,
+    "description": "Simmer tea leaves, milk, jaggery, and cardamom until aromatic.",
+    "teaShopPopular": true
+  },
+  {
+    "id": "poha",
+    "name": "Kanda Poha",
+    "outputItemId": "dish_poha",
+    "ingredients": [
+      { "itemId": "ing_flattened_rice", "quantity": 1 },
+      { "itemId": "crop_onion", "quantity": 1 },
+      { "itemId": "crop_coriander", "quantity": 1 }
+    ],
+    "cookSeconds": 5,
+    "idealWindowStart": 0.50,
+    "idealWindowEnd": 0.82,
+    "baseSellPrice": 48,
+    "description": "Fluffy turmeric poha tempered with sweet onions and fresh dhania.",
+    "teaShopPopular": true
+  },
+  {
+    "id": "aloo_paratha",
+    "name": "Aloo Paratha",
+    "outputItemId": "dish_aloo_paratha",
+    "ingredients": [
+      { "itemId": "ing_flour", "quantity": 1 },
+      { "itemId": "crop_potato", "quantity": 1 },
+      { "itemId": "crop_coriander", "quantity": 1 }
+    ],
+    "cookSeconds": 6,
+    "idealWindowStart": 0.60,
+    "idealWindowEnd": 0.86,
+    "baseSellPrice": 62,
+    "description": "Crisp tawa-roasted flatbread stuffed with spiced village potatoes.",
+    "teaShopPopular": false
+  },
+  {
+    "id": "dal_chawal",
+    "name": "Dal Chawal",
+    "outputItemId": "dish_dal_chawal",
+    "ingredients": [
+      { "itemId": "ing_lentils", "quantity": 1 },
+      { "itemId": "crop_rice", "quantity": 1 },
+      { "itemId": "crop_tomato", "quantity": 1 }
+    ],
+    "cookSeconds": 6,
+    "idealWindowStart": 0.52,
+    "idealWindowEnd": 0.84,
+    "baseSellPrice": 58,
+    "description": "Hearty everyday comfort of slow-simmered toor dal over steamed rice.",
+    "teaShopPopular": false
+  },
+  {
+    "id": "pakora",
+    "name": "Monsoon Pakora",
+    "outputItemId": "dish_pakora",
+    "ingredients": [
+      { "itemId": "ing_besan", "quantity": 1 },
+      { "itemId": "crop_onion", "quantity": 1 },
+      { "itemId": "crop_chilli", "quantity": 1 }
+    ],
+    "cookSeconds": 5,
+    "idealWindowStart": 0.58,
+    "idealWindowEnd": 0.84,
+    "baseSellPrice": 46,
+    "description": "Golden crispy gram-flour fritters served hot with green chillies.",
+    "teaShopPopular": true
+  },
+  {
+    "id": "khichdi",
+    "name": "Comfort Khichdi",
+    "outputItemId": "dish_khichdi",
+    "ingredients": [
+      { "itemId": "crop_rice", "quantity": 1 },
+      { "itemId": "ing_lentils", "quantity": 1 },
+      { "itemId": "ing_spices", "quantity": 1 }
+    ],
+    "cookSeconds": 6,
+    "idealWindowStart": 0.48,
+    "idealWindowEnd": 0.82,
+    "baseSellPrice": 54,
+    "description": "Soothing single-pot rice and lentils gently perfumed with ghee and cumin.",
+    "teaShopPopular": false
+  },
+  {
+    "id": "jalebi",
+    "name": "Crisp Jalebi",
+    "outputItemId": "dish_jalebi",
+    "ingredients": [
+      { "itemId": "ing_flour", "quantity": 1 },
+      { "itemId": "ing_sugar", "quantity": 2 },
+      { "itemId": "ing_spices", "quantity": 1 }
+    ],
+    "cookSeconds": 5,
+    "idealWindowStart": 0.62,
+    "idealWindowEnd": 0.88,
+    "baseSellPrice": 58,
+    "description": "Bright festival coils dipped warm in cardamom-saffron sugar syrup.",
+    "teaShopPopular": true
+  },
+  {
+    "id": "samosa",
+    "name": "Spiced Samosa",
+    "outputItemId": "dish_samosa",
+    "ingredients": [
+      { "itemId": "ing_flour", "quantity": 1 },
+      { "itemId": "crop_potato", "quantity": 1 },
+      { "itemId": "ing_spices", "quantity": 1 }
+    ],
+    "cookSeconds": 5,
+    "idealWindowStart": 0.56,
+    "idealWindowEnd": 0.85,
+    "baseSellPrice": 48,
+    "description": "Crunchy hand-folded pastry filled with roasted cumin potatoes.",
+    "teaShopPopular": true
+  }
+]
