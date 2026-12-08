@@ -65,29 +65,96 @@ jobs:
             }
           '
 
+      - name: Restore cached Android keystore
+        id: keystore-cache
+        if: ${{ secrets.ANDROID_KEYSTORE_BASE64 == '' }}
+        uses: actions/cache@v4
+        with:
+          path: ~/.btp-keystore
+          key: btp-android-keystore-v1
+
+      - name: Prepare or generate persistent Android keystore
+        env:
+          SECRET_KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          SECRET_STORE_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          SECRET_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          SECRET_KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: |
+          KEYSTORE_DIR="$HOME/.btp-keystore"
+          KEYSTORE_FILE="$KEYSTORE_DIR/release-keystore.jks"
+          ENV_FILE="$KEYSTORE_DIR/keystore.env"
+          mkdir -p "$KEYSTORE_DIR"
+          chmod 700 "$KEYSTORE_DIR"
+
+          if [ -n "$SECRET_KEYSTORE_B64" ]; then
+            echo "Using keystore from repository secrets."
+            echo "$SECRET_KEYSTORE_B64" | base64 --decode > "$KEYSTORE_FILE"
+            STORE_PASS="$SECRET_STORE_PASS"
+            KEY_ALIAS="$SECRET_KEY_ALIAS"
+            KEY_PASS="$SECRET_KEY_PASS"
+          elif [ -f "$KEYSTORE_FILE" ] && [ -f "$ENV_FILE" ]; then
+            echo "Reusing existing keystore restored from workflow cache."
+            # shellcheck disable=SC1090
+            source "$ENV_FILE"
+          else
+            echo "First run detected: generating new persistent Android signing keystore."
+            STORE_PASS=$(openssl rand -hex 16)
+            KEY_PASS=$(openssl rand -hex 16)
+            KEY_ALIAS="beyondthepalace"
+
+            echo "::add-mask::$STORE_PASS"
+            echo "::add-mask::$KEY_PASS"
+
+            keytool -genkeypair -v \
+              -keystore "$KEYSTORE_FILE" \
+              -storetype PKCS12 \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -alias "$KEY_ALIAS" \
+              -storepass "$STORE_PASS" \
+              -keypass "$KEY_PASS" \
+              -dname "CN=Beyond the Palace, OU=Devgarh Studio, O=Devgarh, L=Devgarh, S=MP, C=IN"
+
+            printf 'STORE_PASS=%q\nKEY_ALIAS=%q\nKEY_PASS=%q\n' "$STORE_PASS" "$KEY_ALIAS" "$KEY_PASS" > "$ENV_FILE"
+            chmod 600 "$KEYSTORE_FILE" "$ENV_FILE"
+
+            if [ -n "$GH_PAT" ]; then
+              echo "Saving generated keystore into GitHub Repository Secrets for permanent persistence."
+              KEYSTORE_B64=$(base64 -w 0 "$KEYSTORE_FILE")
+              echo "::add-mask::$KEYSTORE_B64"
+              GH_TOKEN="$GH_PAT" gh secret set ANDROID_KEYSTORE_BASE64 --body "$KEYSTORE_B64" --repo "${{ github.repository }}"
+              GH_TOKEN="$GH_PAT" gh secret set ANDROID_KEYSTORE_PASSWORD --body "$STORE_PASS" --repo "${{ github.repository }}"
+              GH_TOKEN="$GH_PAT" gh secret set ANDROID_KEY_ALIAS --body "$KEY_ALIAS" --repo "${{ github.repository }}"
+              GH_TOKEN="$GH_PAT" gh secret set ANDROID_KEY_PASSWORD --body "$KEY_PASS" --repo "${{ github.repository }}"
+            fi
+          fi
+
+          echo "::add-mask::$STORE_PASS"
+          echo "::add-mask::$KEY_PASS"
+          {
+            echo "KEYSTORE_PATH=$KEYSTORE_FILE"
+            echo "KEYSTORE_PASS=$STORE_PASS"
+            echo "KEYSTORE_ALIAS=$KEY_ALIAS"
+            echo "KEY_PASS=$KEY_PASS"
+          } >> "$GITHUB_ENV"
+
       - name: Build Debug APK
         working-directory: android
         run: |
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon
 
-      - name: Build Signed Release APK (if keystore secret is configured)
-        if: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
+      - name: Build Signed Release APK
         working-directory: android
-        env:
-          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
-          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
-          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
-          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
-          echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > app/release-keystore.jks
           chmod +x gradlew
           ./gradlew assembleRelease --no-daemon \
-            -Pandroid.injected.signing.store.file="$(pwd)/app/release-keystore.jks" \
-            -Pandroid.injected.signing.store.password="$ANDROID_KEYSTORE_PASSWORD" \
-            -Pandroid.injected.signing.key.alias="$ANDROID_KEY_ALIAS" \
-            -Pandroid.injected.signing.key.password="$ANDROID_KEY_PASSWORD"
-          rm -f app/release-keystore.jks
+            -Pandroid.injected.signing.store.file="$KEYSTORE_PATH" \
+            -Pandroid.injected.signing.store.password="$KEYSTORE_PASS" \
+            -Pandroid.injected.signing.key.alias="$KEYSTORE_ALIAS" \
+            -Pandroid.injected.signing.key.password="$KEY_PASS"
 
       - name: Upload Debug APK artifact
         uses: actions/upload-artifact@v4
@@ -96,10 +163,9 @@ jobs:
           path: android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
 
-      - name: Upload Release APK artifact
-        if: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
+      - name: Upload Signed Release APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: beyond-the-palace-release-apk
           path: android/app/build/outputs/apk/release/*.apk
-          if-no-files-found: warn
+          if-no-files-found: error
